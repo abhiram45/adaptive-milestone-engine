@@ -1,0 +1,26 @@
+{
+  "node_id": "N01",
+  "title": "Backpropagation Objective",
+  "slides": [
+    {
+      "slide_id": "S01",
+      "title": "Backpropagation Overview",
+      "bullets": [
+        "Objective: Compute gradients for weight updates",
+        "Mechanism: Chain rule applied backward through layers",
+        "Key Components: Loss function, activation functions, weights"
+      ],
+      "speaker_notes": "Introduce backpropagation as the core training mechanism. Emphasize its role in optimizing neural networks through gradient calculation."
+    },
+    {
+      "slide_id": "S02",
+      "title": "Chain Rule in Backpropagation",
+      "bullets": [
+        "Error propagated from output to input layers",
+        "Derivatives multiplied across layers",
+        "Example: dL/dw = dL/dy * dy/dz * dz/dw"
+      ],
+      "speaker_notes": "Demonstrate how the chain rule enables backward propagation. Use a simple example to show derivative multiplication across layers."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "node_id": "N05",
+  "node_title": "Reinforcement: Eigenvalues and Trace",
+  "candidates": [
+    {
+      "video_id": "fNk_zzaMoSs",
+      "title": "Vectors | Chapter 1, Essence of linear algebra",
+      "description": "Beginning the linear algebra series with the basics.\nHelp fund future projects: https://www.patreon.com/3blue1brown\n\nMusic: https://vincerubinetti.bandcamp.com/track/grants-etude\n\nThanks to Elo Marie Viennot and Ambros Gleixner from HTW Berlin (www.htw-berlin.de) for contributing German translations and dubbing.\n\nThanks also to these viewers for their contributions to the subtitles\nArabic: @Cewkins, Hazem\nBengali: Md Rasheduzzaman\nCzech: @Chnapak\nGreek: Nikolaos Tsagkas\nHebrew: Omer Tuchfeld\nItalian: mattiacolucci\nSpanish: Juan Carlos Largo\nThai: own doggoV●ᴥ●V\n\n------------------\n\n3blue1brown is a channel about animating math, in all senses of the word animate.  And you know the drill with YouTube, if you want to stay posted about new videos, subscribe, and click the bell to receive notifications (if you're into that).\n\nIf you are new to this channel and want to see more, a good place to start is this playlist: https://goo.gl/WmnCQZ\n\nVarious social media stuffs:\nWebsite: https://www.3blue1brown.com\nTwitter: https://twitter.com/3Blue1Brown\nPatreon: https://patreon.com/3blue1brown\nFacebook: https://www.facebook.com/3blue1brown\nReddit: https://www.reddit.com/r/3Blue1Brown",
+      "channel_title": "3Blue1Brown",
+      "published_at": "2016-08-06T00:05:49Z",
+      "duration": "PT9M52S",
+      "viewCount": 11738688,
+      "likeCount": 227288,
+      "commentCount": 3883,
+      "url": "https://www.youtube.com/watch?v=fNk_zzaMoSs"
+    },
+    {
+      "video_id": "R6X6UhXvkbE",
+      "title": "18. Example Problem on Finding eigen values and eigen vectors || linear algebra",
+      "description": "Hi viewers...This topic is important for b.tech regular exams. and in this video, I explained it in detail..so don't skip the video and watch till the end. if you have any doubts please comment below.\n\nNext video on which topic do you want to see... comment below...based on that I will make a video.\n\nI need all of your support so I request you all please like share and subscribe to my channel 🙏\n\nI solved one more problem on eigenvalues and eigenvectors. please go through the below-given link.\n\nhttps://youtu.be/I4qjm6tpICg\n\n#engineeringmathematics #linearalgebra  #eigenvalues&eigenvectors #mechanicalengineering #btech",
+      "channel_title": "learn MECH courses with Nagamani",
+      "published_at": "2021-08-28T14:08:10Z",
+      "duration": "PT11M43S",
+      "viewCount": 824533,
+      "likeCount": 11575,
+      "commentCount": 462,
+      "url": "https://www.youtube.com/watch?v=R6X6UhXvkbE"
+    },
+    {
+      "video_id": "-GcrsEqzmsA",
+      "title": "MaDL - Eigenvalue and Singular Value Decomposition",
+      "description": "Lecture: Math for Deep Learning (MaDL)\n(Prof. Andreas Geiger, University of Tübingen)\nCourse Website with Slides: https://uni-tuebingen.de/de/241678",
+      "channel_title": "Tübingen Machine Learning",
+      "published_at": "2022-11-15T11:41:41Z",
+      "duration": "PT13M39S",
+      "viewCount": 6654,
+      "likeCount": 108,
+      "commentCount": null,
+      "url": "https://www.youtube.com/watch?v=-GcrsEqzmsA"
+    },
+    {
+      "video_id": "4AuarIZcd_M",
+      "title": "Linear Algebra | Reinforcement Learning (INF8953DE) | Tutorial-1",
+      "description": "This video gives an introduction to Linear Algebra and its application in Machine Learning.\n\nTo follow along with the course schedule and syllabus, visit:\nhttps://chandar-lab.github.io/INF8953DE/2021\n\nSarath Chandar \nAssistant Professor @ École Polytechnique de Montréal,\nCore faculty member @ Mila - The Quebec AI Institute\nhttp://sarathchandar.in/\n\nHappy Learning",
+      "channel_title": "chandar-lab",
+      "published_at": "2021-09-14T02:51:51Z",
+      "duration": "PT56M11S",
+      "viewCount": 665,
+      "likeCount": 4,
+      "commentCount": 0,
+      "url": "https://www.youtube.com/watch?v=4AuarIZcd_M"
+    },
+    {
+      "video_id": "T8KWf8sAFM4",
+      "title": "EigenTrace Large Language Model RLHF Analyzer Live Stream on Current Events",
+      "description": "",
+      "channel_title": "A.I.N.N. - Live News and EigenTrace LLM Analysis",
+      "published_at": "2026-05-10T12:45:56Z",
+      "duration": "PT11M2S",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 0,
+      "url": "https://www.youtube.com/watch?v=T8KWf8sAFM4"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "node_id": "N03",
+  "title": "Linear Transformations",
+  "one_line_goal": "Understand how matrices represent linear transformations and their geometric interpretations",
+  "section_writeup_md": "Linear transformations are functions that preserve vector addition and scalar multiplication. Matrices represent these transformations by applying row operations to vectors. Geometrically, they can scale, rotate, reflect, or shear vectors in space. Key properties include linearity, invertibility, and eigenvalues. Common misconceptions include confusing transformations with general matrix operations or assuming all matrices represent valid transformations.",
+  "misconceptions": [
+    {
+      "title": "All matrices represent valid linear transformations",
+      "correction": "Matrices represent linear transformations only if they satisfy the properties of linearity (additivity and homogeneity). Not all matrix operations correspond to valid transformations."
+    },
+    {
+      "title": "Linear transformations always preserve distances",
+      "correction": "Linear transformations can scale or distort distances. Only orthogonal matrices (rotation/reflection) preserve Euclidean distances."
+    }
+  ],
+  "worked_examples": [
+    {
+      "title": "Scaling Transformation",
+      "problem": "Apply the matrix [[2,0],[0,3]] to the vector [1,1].",
+      "solution": "Result: [2,3]. The matrix scales the x-component by 2 and y-component by 3."
+    },
+    {
+      "title": "Rotation Transformation",
+      "problem": "Apply the rotation matrix [[cosθ, -sinθ],[sinθ, cosθ]] to the vector [1,0] where θ=90°.",
+      "solution": "Result: [0,1]. The matrix rotates the vector 90° counterclockwise."
+    }
+  ],
+  "slide_deck": {
+    "slides": [
+      {
+        "slide_id": "S01",
+        "title": "Introduction to Linear Transformations",
+        "bullets": [
+          "Definition: f(u + v) = f(u) + f(v), f(cu) = cf(u)",
+          "Matrix representation: A ∈ ℝ^{m×n} transforms vectors in ℝ^n → ℝ^m",
+          "Geometric interpretations: scaling, rotation, projection"
+        ],
+        "speaker_notes": "Start with the algebraic definition, then connect to visual representations."
+      },
+      {
+        "slide_id": "S02",
+        "title": "Common Misconceptions",
+        "bullets": [
+          "Misconception: Matrices are always linear transformations",
+          "Misconception: All transformations preserve distance"
+        ],
+        "speaker_notes": "Address these misconceptions through examples and counterexamples."
+      },
+      {
+        "slide_id": "S03",
+        "title": "Worked Example 1",
+        "bullets": [
+          "Matrix: [[2,0],[0,3]]",
+          "Vector: [1,1]",
+          "Result: [2,3]"
+        ],
+        "speaker_notes": "Walk through the matrix multiplication step-by-step."
+      },
+      {
+        "slide_id": "S04",
+        "title": "Worked Example 2",
+        "bullets": [
+          "Matrix: [[0,-1],[1,0]] (θ=90°)",
+          "Vector: [1,0]",
+          "Result: [0,1]"
+        ],
+        "speaker_notes": "Emphasize the geometric effect of rotation."
+      }
+    ]
+  },
+  "narration": {
+    "segments": [
+      {
+        "segment_id": "SEG01",
+        "slide_id": "S01",
+        "text": "We begin by defining linear transformations algebraically and then explore their geometric implications. Remember, these transformations must satisfy both additivity and homogeneity."
+      },
+      {
+        "segment_id": "SEG02",
+        "slide_id": "S02",
+        "text": "Let's clarify common misunderstandings. First, not all matrices represent valid transformations. Second, only specific transformations (orthogonal matrices) preserve distances."
+      },
+      {
+        "segment_id": "SEG03",
+        "slide_id": "S03",
+        "text": "Let's apply the scaling matrix to the vector [1,1]. Multiplying the first row by 1 gives 2, and the second row by 1 gives 3. The result is [2,3]."
+      },
+      {
+        "segment_id": "SEG04",
+        "slide_id": "S04",
+        "text": "Now, consider the rotation matrix for 90°. Applying it to [1,0] swaps the components and negates the x-component, resulting in [0,1]. This demonstrates a counterclockwise rotation."
+      }
+    ]
+  }
+}

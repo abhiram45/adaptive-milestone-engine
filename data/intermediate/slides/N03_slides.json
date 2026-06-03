@@ -1,0 +1,36 @@
+{
+  "node_id": "N03",
+  "title": "Overfitting Mitigation Strategies",
+  "slides": [
+    {
+      "slide_id": "S01",
+      "title": "Overfitting and Mitigation Overview",
+      "bullets": [
+        "Overfitting: Model memorizes training data, fails on new data.",
+        "Mitigation strategies: Regularization, dropout, data augmentation, early stopping, cross-validation."
+      ],
+      "speaker_notes": "Introduce overfitting as a critical challenge in neural networks. Highlight the trade-off between model complexity and generalization."
+    },
+    {
+      "slide_id": "S02",
+      "title": "Key Mitigation Techniques",
+      "bullets": [
+        "L1/L2 Regularization: Penalizes large weights.",
+        "Dropout: Randomly disables neurons during training.",
+        "Data Augmentation: Transform training data to increase diversity.",
+        "Early Stopping: Trains until validation performance plateaus."
+      ],
+      "speaker_notes": "Explain each technique with a brief example. Emphasize when to use each method (e.g., dropout for deep networks)."
+    },
+    {
+      "slide_id": "S03",
+      "title": "Worked Example: Dropout",
+      "bullets": [
+        "Problem: Model overfits training data.",
+        "Solution: Apply dropout (e.g., 50% rate) during training.",
+        "Result: Improved validation accuracy."
+      ],
+      "speaker_notes": "Demonstrate how dropout prevents co-adaptation of neurons. Use a simple network diagram for visualization."
+    }
+  ]
+}

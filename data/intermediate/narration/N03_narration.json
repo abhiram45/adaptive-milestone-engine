@@ -1,0 +1,21 @@
+{
+  "node_id": "N03",
+  "title": "Overfitting Mitigation Strategies",
+  "segments": [
+    {
+      "segment_id": "SEG01",
+      "slide_id": "S01",
+      "text": "Welcome to today's session on overfitting mitigation. We'll explore why models overfit and how to prevent it. By the end, you'll understand key strategies like regularization and dropout."
+    },
+    {
+      "segment_id": "SEG02",
+      "slide_id": "S02",
+      "text": "Let's dive into the techniques. Regularization adds a penalty to the loss function, while dropout randomly deactivates neurons. Data augmentation increases diversity, and early stopping halts training when validation performance plateaus."
+    },
+    {
+      "segment_id": "SEG03",
+      "slide_id": "S03",
+      "text": "Consider this example: a model overfits training data. By applying dropout, we force the network to learn more robust features, leading to better generalization on new data."
+    }
+  ]
+}

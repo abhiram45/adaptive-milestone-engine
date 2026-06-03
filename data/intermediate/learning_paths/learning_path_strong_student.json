@@ -1,0 +1,107 @@
+{
+  "topic": "Linear Algebra",
+  "audience": "student who is already good at linear algebra",
+  "assumptions": [
+    "extremely strong at all concepts of linear algebra"
+  ],
+  "nodes": [
+    {
+      "id": "N01",
+      "title": "Vector Spaces and Subspaces",
+      "one_line_goal": "Understand the structure and properties of vector spaces and subspaces.",
+      "prereqs": []
+    },
+    {
+      "id": "N02",
+      "title": "Matrix Theory and Operations",
+      "one_line_goal": "Master matrix operations and their algebraic properties.",
+      "prereqs": []
+    },
+    {
+      "id": "N03",
+      "title": "Linear Transformations",
+      "one_line_goal": "Explore linear transformations and their applications.",
+      "prereqs": [
+        "N01"
+      ]
+    },
+    {
+      "id": "N04",
+      "title": "Eigenvalues and Diagonalization",
+      "one_line_goal": "Analyze eigenvalues, eigenvectors, and diagonalization.",
+      "prereqs": [
+        "N01",
+        "N02",
+        "N03"
+      ]
+    },
+    {
+      "id": "N05",
+      "title": "Applications in Data Science",
+      "one_line_goal": "Apply linear algebra in data science and machine learning.",
+      "prereqs": [
+        "N04"
+      ]
+    },
+    {
+      "id": "N06",
+      "title": "Optimization Techniques",
+      "one_line_goal": "Use linear algebra for optimization problems.",
+      "prereqs": [
+        "N04"
+      ]
+    },
+    {
+      "id": "N07",
+      "title": "Connections to Abstract Algebra",
+      "one_line_goal": "Connect linear algebra to abstract algebra and other mathematical structures.",
+      "prereqs": [
+        "N01",
+        "N03"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "N01",
+      "to": "N03"
+    },
+    {
+      "from": "N01",
+      "to": "N04"
+    },
+    {
+      "from": "N02",
+      "to": "N04"
+    },
+    {
+      "from": "N03",
+      "to": "N04"
+    },
+    {
+      "from": "N03",
+      "to": "N07"
+    },
+    {
+      "from": "N04",
+      "to": "N05"
+    },
+    {
+      "from": "N04",
+      "to": "N06"
+    },
+    {
+      "from": "N01",
+      "to": "N07"
+    }
+  ],
+  "suggested_order": [
+    "N01",
+    "N02",
+    "N03",
+    "N04",
+    "N05",
+    "N06",
+    "N07"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "node_id": "N02",
+  "title": "Matrix Methods for Systems",
+  "one_line_goal": "Apply matrix operations (row reduction, inverse matrices) to solve systems efficiently",
+  "section_writeup_md": "Matrix methods provide systematic ways to solve linear systems. Key techniques include row reduction (Gaussian elimination) to transform systems into row-echelon form, and inverse matrices for solving $ Ax = b $ when $ A $ is invertible. Row operations preserve solutions but require careful tracking of equivalences. Inverse matrices require $ A $ to be square and non-singular (det ≠ 0). These methods are efficient for large systems but require mastery of matrix algebra fundamentals.",
+  "misconceptions": [
+    {
+      "title": "Row operations alter the system's solution set",
+      "correction": "Gaussian elimination preserves solutions through equivalent transformations, but improper operations (e.g., multiplying a row by zero) can introduce errors."
+    },
+    {
+      "title": "Inverse matrices work for any square matrix",
+      "correction": "Only non-singular (invertible) matrices have inverses; singular matrices fail to have unique solutions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "title": "Row Reduction Example",
+      "problem": "Solve $ 2x + y = 5 $ and $ x - 3y = 3 $ using row operations.",
+      "solution": "Write augmented matrix:\n$$\n\\begin{bmatrix}2 & 1 & | & 5\\ 1 & -3 & | & 3\\end{bmatrix}$$\nSwap Row 1 and Row 2:\n$$\n\\begin{bmatrix}1 & -3 & | & 3\\ 2 & 1 & | & 5\\end{bmatrix}$$\nRow2 = Row2 - 2*Row1:\n$$\n\\begin{bmatrix}1 & -3 & | & 3\\ 0 & 7 & | & -1\\end{bmatrix}$$\nBack-substitute: $ y = 1/7 $, $ x = 3 + 3(1/7) = 12/7 $."
+    },
+    {
+      "title": "Inverse Matrix Example",
+      "problem": "Solve $ 2x + y = 4 $ and $ x - 2y = -1 $ using matrix inversion.",
+      "solution": "Write $ A = \\begin{bmatrix}2 & 1\\ 1 & -2\\end{bmatrix} $, $ b = \\begin{bmatrix}4\\ -1\\end{bmatrix} $.\nCompute $ A^{-1} = \\frac{1}{-5} \\begin{bmatrix}-2 & -1\\ -1 & 2\\end{bmatrix} $.\nMultiply: $ x = -\\frac{1}{5}( -8 + 1 ) = 7/5 $, $ y = -\\frac{1}{5}( -2 -4 ) = 6/5 $."
+    }
+  ],
+  "slide_deck": {
+    "slides": [
+      {
+        "slide_id": "S01",
+        "title": "Matrix Methods Overview",
+        "bullets": [
+          "Linear systems can be represented as $ Ax = b $",
+          "Row reduction transforms systems to upper triangular form",
+          "Inverse matrices provide direct solutions for non-singular $ A $"
+        ],
+        "speaker_notes": "Introduce matrix notation and key methods. Emphasize when each technique is applicable."
+      },
+      {
+        "slide_id": "S02",
+        "title": "Row Operations",
+        "bullets": [
+          "Swap rows",
+          "Multiply a row by non-zero scalar",
+          "Add/subtract multiples of rows"
+        ],
+        "speaker_notes": "Demonstrate how these operations maintain solution equivalence while simplifying systems."
+      },
+      {
+        "slide_id": "S03",
+        "title": "Inverse Matrix",
+        "bullets": [
+          "Only applicable for square matrices",
+          "Requires determinant ≠ 0",
+          "Formula: $ A^{-1} = \\frac{1}{\\det A} \\text{adj}(A) $"
+        ],
+        "speaker_notes": "Highlight the conditions for invertibility and the adjugate matrix calculation."
+      },
+      {
+        "slide_id": "S04",
+        "title": "Application Example",
+        "bullets": [
+          "Solving economic models",
+          "Engineering circuit analysis",
+          "Data fitting in machine learning"
+        ],
+        "speaker_notes": "Show real-world relevance of matrix methods beyond basic algebra."
+      }
+    ]
+  },
+  "narration": {
+    "segments": [
+      {
+        "segment_id": "SEG01",
+        "slide_id": "S01",
+        "text": "Today we'll explore how matrices can systematically solve linear systems. We'll cover row reduction and inverse matrices, which are foundational for advanced applications in science and engineering."
+      },
+      {
+        "segment_id": "SEG02",
+        "slide_id": "S02",
+        "text": "These row operations are powerful tools. Remember, swapping rows changes the order but not the solution set. Multiplying a row by a scalar scales the equation, while adding rows eliminates variables."
+      },
+      {
+        "segment_id": "SEG03",
+        "slide_id": "S03",
+        "text": "Inverse matrices are a shortcut when the system is square and non-singular. The determinant tells us if an inverse exists. The adjugate matrix involves cofactors, which can be tricky to compute."
+      },
+      {
+        "segment_id": "SEG04",
+        "slide_id": "S04",
+        "text": "From economics to machine learning, matrix methods underpin many real-world problems. Understanding these techniques will empower you to tackle complex systems efficiently."
+      }
+    ]
+  }
+}

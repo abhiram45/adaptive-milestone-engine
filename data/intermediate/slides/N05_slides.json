@@ -1,0 +1,57 @@
+{
+  "node_id": "N05",
+  "title": "Applications of Linear Algebra",
+  "slides": [
+    {
+      "slide_id": "S01",
+      "title": "Introduction to Applications",
+      "bullets": [
+        "Linear algebra as foundation for modern science",
+        "Key application domains",
+        "Role of eigenvalues in systems analysis"
+      ],
+      "speaker_notes": "Start with the importance of linear algebra in various fields. Highlight the transition from theory to practical use cases."
+    },
+    {
+      "slide_id": "S02",
+      "title": "Domain-Specific Applications",
+      "bullets": [
+        "Computer graphics: 3D transformations",
+        "Machine learning: Dimensionality reduction",
+        "Physics: Quantum states",
+        "Economics: Input-output analysis"
+      ],
+      "speaker_notes": "Show how different fields leverage linear algebra concepts. Emphasize the versatility of the mathematical framework."
+    },
+    {
+      "slide_id": "S03",
+      "title": "Case Study: PCA",
+      "bullets": [
+        "Covariance matrix analysis",
+        "Eigenvalue decomposition",
+        "Variance explanation ratio"
+      ],
+      "speaker_notes": "Walk through PCA steps to demonstrate practical implementation of linear algebra concepts."
+    },
+    {
+      "slide_id": "S04",
+      "title": "Common Misconceptions",
+      "bullets": [
+        "Linear transformations vs matrices",
+        "Eigenvalue interpretation",
+        "Matrix inversion vs solving systems"
+      ],
+      "speaker_notes": "Address common pitfalls to reinforce correct understanding of core concepts."
+    },
+    {
+      "slide_id": "S05",
+      "title": "Summary & Challenges",
+      "bullets": [
+        "Apply concepts to novel problems",
+        "Interpret mathematical results contextually",
+        "Bridge theory-practice gap"
+      ],
+      "speaker_notes": "Encourage critical thinking about real-world applications and the limitations of mathematical models."
+    }
+  ]
+}

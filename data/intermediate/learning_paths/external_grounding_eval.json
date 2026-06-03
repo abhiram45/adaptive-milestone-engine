@@ -1,0 +1,13 @@
+{
+  "coverage_score_1_to_10": 7,
+  "missing_core_topics": [
+    "Linear systems",
+    "Duality",
+    "Relationship with geometry"
+  ],
+  "hallucinated_topics": [
+    "Inner Product Spaces",
+    "Singular Value Decomposition"
+  ],
+  "commentary": "The generated DAG covers most core concepts from the Wikipedia TOC but misses 'Linear systems', 'Duality', and 'Relationship with geometry'. 'Inner Product Spaces' and 'Singular Value Decomposition' are advanced topics not explicitly listed in the TOC and may be considered niche for a standard learner. Eigenvalues are included, which are core but not explicitly named in the TOC."
+}

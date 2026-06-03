@@ -1,0 +1,16 @@
+{
+  "node_id": "N01",
+  "title": "Backpropagation Objective",
+  "segments": [
+    {
+      "segment_id": "SEG01",
+      "slide_id": "S01",
+      "text": "Today we'll explore backpropagation, the process that enables neural networks to learn from data. Its primary objective is to calculate gradients for weight updates, allowing the network to minimize prediction errors through optimization algorithms."
+    },
+    {
+      "segment_id": "SEG02",
+      "slide_id": "S02",
+      "text": "Let's break down how backpropagation works. The chain rule is fundamental here - it allows us to compute derivatives of the loss function with respect to each weight by multiplying derivatives across layers. This backward propagation of errors is what makes neural networks trainable."
+    }
+  ]
+}

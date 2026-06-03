@@ -1,0 +1,7 @@
+1
+00:00:00,000 --> 00:00:14,571
+Today we'll explore backpropagation, the process that enables neural networks to learn from data. Its primary objective is to calculate gradients for weight updates, allowing the network to minimize prediction errors through optimization algorithms.
+
+2
+00:00:14,571 --> 00:00:33,429
+Let's break down how backpropagation works. The chain rule is fundamental here - it allows us to compute derivatives of the loss function with respect to each weight by multiplying derivatives across layers. This backward propagation of errors is what makes neural networks trainable.

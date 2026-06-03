@@ -1,0 +1,7 @@
+{
+  "old_difficulty": 8,
+  "post_score": 4.0,
+  "threshold": 6,
+  "new_difficulty": 7,
+  "update_rule": "score < threshold => difficulty - 1"
+}

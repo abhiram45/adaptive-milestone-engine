@@ -1,0 +1,1595 @@
+[
+  {
+    "video_id": "oKqtgz2eo-Y",
+    "node_id": "N01",
+    "node_title": "System of Equations Solving",
+    "topic_id": "T01",
+    "topic": "Elimination Method",
+    "items": [
+      {
+        "i": 0,
+        "text": "consider the following two equations",
+        "start": 0.96,
+        "duration": 5.28
+      },
+      {
+        "i": 1,
+        "text": "two x plus three y",
+        "start": 3.84,
+        "duration": 4.079
+      },
+      {
+        "i": 2,
+        "text": "is equal to eight",
+        "start": 6.24,
+        "duration": 4.96
+      },
+      {
+        "i": 3,
+        "text": "and also five x",
+        "start": 7.919,
+        "duration": 5.84
+      },
+      {
+        "i": 4,
+        "text": "minus three y",
+        "start": 11.2,
+        "duration": 5.76
+      },
+      {
+        "i": 5,
+        "text": "is equal to negative one",
+        "start": 13.759,
+        "duration": 6.081
+      },
+      {
+        "i": 6,
+        "text": "how can we solve these two equations",
+        "start": 16.96,
+        "duration": 4.64
+      },
+      {
+        "i": 7,
+        "text": "using elimination",
+        "start": 19.84,
+        "duration": 3.279
+      },
+      {
+        "i": 8,
+        "text": "which is also known as the addition",
+        "start": 21.6,
+        "duration": 3.839
+      },
+      {
+        "i": 9,
+        "text": "method",
+        "start": 23.119,
+        "duration": 2.32
+      },
+      {
+        "i": 10,
+        "text": "using elimination",
+        "start": 25.92,
+        "duration": 2.88
+      },
+      {
+        "i": 11,
+        "text": "what you want to do is add the two",
+        "start": 27.439,
+        "duration": 2.961
+      },
+      {
+        "i": 12,
+        "text": "equations",
+        "start": 28.8,
+        "duration": 4.16
+      },
+      {
+        "i": 13,
+        "text": "3y plus negative 3y",
+        "start": 30.4,
+        "duration": 4.96
+      },
+      {
+        "i": 14,
+        "text": "these two cancel",
+        "start": 32.96,
+        "duration": 5.84
+      },
+      {
+        "i": 15,
+        "text": "2x plus 5x is 7x",
+        "start": 35.36,
+        "duration": 6.48
+      },
+      {
+        "i": 16,
+        "text": "and 8 plus negative 1 is 7.",
+        "start": 38.8,
+        "duration": 5.84
+      },
+      {
+        "i": 17,
+        "text": "so now if we divide both sides by seven",
+        "start": 41.84,
+        "duration": 4.96
+      },
+      {
+        "i": 18,
+        "text": "we can get the value of x",
+        "start": 44.64,
+        "duration": 5.2
+      },
+      {
+        "i": 19,
+        "text": "seven divided by seven is one",
+        "start": 46.8,
+        "duration": 5.2
+      },
+      {
+        "i": 20,
+        "text": "now once you have the value of x you can",
+        "start": 49.84,
+        "duration": 3.52
+      },
+      {
+        "i": 21,
+        "text": "plug it into the first or even the",
+        "start": 52.0,
+        "duration": 2.8
+      },
+      {
+        "i": 22,
+        "text": "second equation",
+        "start": 53.36,
+        "duration": 2.879
+      },
+      {
+        "i": 23,
+        "text": "let's use the first one",
+        "start": 54.8,
+        "duration": 5.04
+      },
+      {
+        "i": 24,
+        "text": "let's replace x with one",
+        "start": 56.239,
+        "duration": 3.601
+      },
+      {
+        "i": 25,
+        "text": "so we're gonna have two times one plus",
+        "start": 60.64,
+        "duration": 3.36
+      },
+      {
+        "i": 26,
+        "text": "three y",
+        "start": 62.8,
+        "duration": 2.56
+      },
+      {
+        "i": 27,
+        "text": "is equal to eight",
+        "start": 64.0,
+        "duration": 3.68
+      },
+      {
+        "i": 28,
+        "text": "two times one is two",
+        "start": 65.36,
+        "duration": 7.16
+      },
+      {
+        "i": 29,
+        "text": "next let's subtract both sides by two",
+        "start": 67.68,
+        "duration": 4.84
+      },
+      {
+        "i": 30,
+        "text": "so",
+        "start": 74.159,
+        "duration": 2.481
+      },
+      {
+        "i": 31,
+        "text": "that cancels",
+        "start": 74.88,
+        "duration": 3.919
+      },
+      {
+        "i": 32,
+        "text": "so we're going to have now is 3y",
+        "start": 76.64,
+        "duration": 5.2
+      },
+      {
+        "i": 33,
+        "text": "is equal to 8 minus 2 which is 6.",
+        "start": 78.799,
+        "duration": 5.841
+      },
+      {
+        "i": 34,
+        "text": "and now let's divide both sides by 3.",
+        "start": 81.84,
+        "duration": 5.68
+      },
+      {
+        "i": 35,
+        "text": "6 divided by three is two",
+        "start": 84.64,
+        "duration": 6.56
+      },
+      {
+        "i": 36,
+        "text": "so y equals two",
+        "start": 87.52,
+        "duration": 5.2
+      },
+      {
+        "i": 37,
+        "text": "so to write your answer as an ordered",
+        "start": 91.2,
+        "duration": 5.2
+      },
+      {
+        "i": 38,
+        "text": "pair it's gonna be one comma two",
+        "start": 92.72,
+        "duration": 5.84
+      },
+      {
+        "i": 39,
+        "text": "now let's try another example",
+        "start": 96.4,
+        "duration": 4.079
+      },
+      {
+        "i": 40,
+        "text": "let's say that 2x",
+        "start": 98.56,
+        "duration": 3.36
+      },
+      {
+        "i": 41,
+        "text": "plus",
+        "start": 100.479,
+        "duration": 4.401
+      },
+      {
+        "i": 42,
+        "text": "5y is equal to 19",
+        "start": 101.92,
+        "duration": 4.879
+      },
+      {
+        "i": 43,
+        "text": "and also x",
+        "start": 104.88,
+        "duration": 4.0
+      },
+      {
+        "i": 44,
+        "text": "minus 2y",
+        "start": 106.799,
+        "duration": 4.0
+      },
+      {
+        "i": 45,
+        "text": "is equal to negative 4.",
+        "start": 108.88,
+        "duration": 4.16
+      },
+      {
+        "i": 46,
+        "text": "now this example is a little different",
+        "start": 110.799,
+        "duration": 4.801
+      },
+      {
+        "i": 47,
+        "text": "if we add the two equations",
+        "start": 113.04,
+        "duration": 5.28
+      },
+      {
+        "i": 48,
+        "text": "x or y will not cancel completely",
+        "start": 115.6,
+        "duration": 5.519
+      },
+      {
+        "i": 49,
+        "text": "so we need to modify it",
+        "start": 118.32,
+        "duration": 4.72
+      },
+      {
+        "i": 50,
+        "text": "so we need to choose if we want to",
+        "start": 121.119,
+        "duration": 5.04
+      },
+      {
+        "i": 51,
+        "text": "cancel x or y",
+        "start": 123.04,
+        "duration": 5.839
+      },
+      {
+        "i": 52,
+        "text": "since x has smaller numbers",
+        "start": 126.159,
+        "duration": 5.281
+      },
+      {
+        "i": 53,
+        "text": "let's try to cancel x",
+        "start": 128.879,
+        "duration": 4.561
+      },
+      {
+        "i": 54,
+        "text": "all we need to do is multiply the second",
+        "start": 131.44,
+        "duration": 3.12
+      },
+      {
+        "i": 55,
+        "text": "equation",
+        "start": 133.44,
+        "duration": 3.92
+      },
+      {
+        "i": 56,
+        "text": "by negative two",
+        "start": 134.56,
+        "duration": 4.96
+      },
+      {
+        "i": 57,
+        "text": "since we have a positive two here",
+        "start": 137.36,
+        "duration": 3.68
+      },
+      {
+        "i": 58,
+        "text": "we want this to be a negative two so",
+        "start": 139.52,
+        "duration": 4.0
+      },
+      {
+        "i": 59,
+        "text": "that it's going to cancel",
+        "start": 141.04,
+        "duration": 3.76
+      },
+      {
+        "i": 60,
+        "text": "now i'm going to rewrite the first",
+        "start": 143.52,
+        "duration": 3.68
+      },
+      {
+        "i": 61,
+        "text": "equation",
+        "start": 144.8,
+        "duration": 2.4
+      },
+      {
+        "i": 62,
+        "text": "now the second equation multiply",
+        "start": 148.48,
+        "duration": 4.32
+      },
+      {
+        "i": 63,
+        "text": "everything times 2 and 1x times negative",
+        "start": 150.08,
+        "duration": 4.48
+      },
+      {
+        "i": 64,
+        "text": "2",
+        "start": 152.8,
+        "duration": 3.6
+      },
+      {
+        "i": 65,
+        "text": "is negative 2x",
+        "start": 154.56,
+        "duration": 4.8
+      },
+      {
+        "i": 66,
+        "text": "negative 2y times negative 2",
+        "start": 156.4,
+        "duration": 5.52
+      },
+      {
+        "i": 67,
+        "text": "is positive 4y",
+        "start": 159.36,
+        "duration": 4.32
+      },
+      {
+        "i": 68,
+        "text": "and negative 4 times negative 2 is",
+        "start": 161.92,
+        "duration": 3.36
+      },
+      {
+        "i": 69,
+        "text": "positive 8.",
+        "start": 163.68,
+        "duration": 4.48
+      },
+      {
+        "i": 70,
+        "text": "now let's add the two equations",
+        "start": 165.28,
+        "duration": 5.28
+      },
+      {
+        "i": 71,
+        "text": "so those two will cancel",
+        "start": 168.16,
+        "duration": 5.28
+      },
+      {
+        "i": 72,
+        "text": "5y plus 4y is 9y",
+        "start": 170.56,
+        "duration": 4.8
+      },
+      {
+        "i": 73,
+        "text": "19 plus 8",
+        "start": 173.44,
+        "duration": 3.36
+      },
+      {
+        "i": 74,
+        "text": "is 27.",
+        "start": 175.36,
+        "duration": 4.239
+      },
+      {
+        "i": 75,
+        "text": "now let's divide both sides by 9.",
+        "start": 176.8,
+        "duration": 5.68
+      }
+    ],
+    "topic_start": 0.96,
+    "topic_end": 182.48000000000002
+  },
+  {
+    "video_id": "oKqtgz2eo-Y",
+    "node_id": "N01",
+    "node_title": "System of Equations Solving",
+    "topic_id": "T02",
+    "topic": "Substitution Method",
+    "items": [
+      {
+        "i": 76,
+        "text": "27 divided by 9 is 3.",
+        "start": 179.599,
+        "duration": 6.56
+      },
+      {
+        "i": 77,
+        "text": "now let's find the value of x",
+        "start": 182.48,
+        "duration": 3.679
+      },
+      {
+        "i": 78,
+        "text": "so let's use",
+        "start": 186.959,
+        "duration": 3.36
+      },
+      {
+        "i": 79,
+        "text": "the first equation",
+        "start": 188.4,
+        "duration": 5.68
+      },
+      {
+        "i": 80,
+        "text": "let's replace y with three",
+        "start": 190.319,
+        "duration": 3.761
+      },
+      {
+        "i": 81,
+        "text": "five times three",
+        "start": 194.4,
+        "duration": 3.68
+      },
+      {
+        "i": 82,
+        "text": "is fifteen",
+        "start": 196.159,
+        "duration": 6.401
+      },
+      {
+        "i": 83,
+        "text": "next let's subtract both sides by 15.",
+        "start": 198.08,
+        "duration": 4.48
+      },
+      {
+        "i": 84,
+        "text": "so those will cancel",
+        "start": 205.36,
+        "duration": 5.28
+      },
+      {
+        "i": 85,
+        "text": "19 minus 15 that's equal to 4",
+        "start": 207.2,
+        "duration": 5.2
+      },
+      {
+        "i": 86,
+        "text": "and if we divide both sides by 2 we can",
+        "start": 210.64,
+        "duration": 4.4
+      },
+      {
+        "i": 87,
+        "text": "see that 4 divided by 2 is 2",
+        "start": 212.4,
+        "duration": 5.04
+      },
+      {
+        "i": 88,
+        "text": "so x is equal to 2.",
+        "start": 215.04,
+        "duration": 3.839
+      },
+      {
+        "i": 89,
+        "text": "so therefore the solution to this",
+        "start": 217.44,
+        "duration": 2.879
+      },
+      {
+        "i": 90,
+        "text": "problem",
+        "start": 218.879,
+        "duration": 3.36
+      },
+      {
+        "i": 91,
+        "text": "is 2 comma 3.",
+        "start": 220.319,
+        "duration": 3.28
+      },
+      {
+        "i": 92,
+        "text": "that's the answer",
+        "start": 222.239,
+        "duration": 3.201
+      },
+      {
+        "i": 93,
+        "text": "so that's how you can solve a system of",
+        "start": 223.599,
+        "duration": 3.2
+      },
+      {
+        "i": 94,
+        "text": "two equations",
+        "start": 225.44,
+        "duration": 4.24
+      },
+      {
+        "i": 95,
+        "text": "using the elimination method",
+        "start": 226.799,
+        "duration": 4.321
+      },
+      {
+        "i": 96,
+        "text": "in this lesson we're going to talk about",
+        "start": 229.68,
+        "duration": 2.88
+      },
+      {
+        "i": 97,
+        "text": "how to solve",
+        "start": 231.12,
+        "duration": 3.199
+      },
+      {
+        "i": 98,
+        "text": "a system of two equations using",
+        "start": 232.56,
+        "duration": 3.52
+      },
+      {
+        "i": 99,
+        "text": "substitution",
+        "start": 234.319,
+        "duration": 3.761
+      },
+      {
+        "i": 100,
+        "text": "so the first equation that we have",
+        "start": 236.08,
+        "duration": 4.719
+      },
+      {
+        "i": 101,
+        "text": "is y is equal to 5 minus 2x",
+        "start": 238.08,
+        "duration": 6.0
+      },
+      {
+        "i": 102,
+        "text": "and the second one is 4x plus 3y",
+        "start": 240.799,
+        "duration": 5.36
+      },
+      {
+        "i": 103,
+        "text": "is equal to 13.",
+        "start": 244.08,
+        "duration": 3.68
+      },
+      {
+        "i": 104,
+        "text": "so what should we do here if we want to",
+        "start": 246.159,
+        "duration": 4.16
+      },
+      {
+        "i": 105,
+        "text": "solve by substitution",
+        "start": 247.76,
+        "duration": 4.559
+      },
+      {
+        "i": 106,
+        "text": "well what we want to do is we want to",
+        "start": 250.319,
+        "duration": 4.721
+      },
+      {
+        "i": 107,
+        "text": "replace or substitute y in the second",
+        "start": 252.319,
+        "duration": 3.92
+      },
+      {
+        "i": 108,
+        "text": "equation",
+        "start": 255.04,
+        "duration": 3.28
+      },
+      {
+        "i": 109,
+        "text": "with five minus two x",
+        "start": 256.239,
+        "duration": 6.24
+      },
+      {
+        "i": 110,
+        "text": "because y is equal to five minus two x",
+        "start": 258.32,
+        "duration": 7.92
+      },
+      {
+        "i": 111,
+        "text": "so we're gonna have is four x plus three",
+        "start": 262.479,
+        "duration": 6.241
+      },
+      {
+        "i": 112,
+        "text": "times five minus two x",
+        "start": 266.24,
+        "duration": 4.8
+      },
+      {
+        "i": 113,
+        "text": "and that's equal to thirteen",
+        "start": 268.72,
+        "duration": 5.52
+      },
+      {
+        "i": 114,
+        "text": "now let's go ahead and distribute three",
+        "start": 271.04,
+        "duration": 7.36
+      },
+      {
+        "i": 115,
+        "text": "so three times five that's fifteen",
+        "start": 274.24,
+        "duration": 4.16
+      },
+      {
+        "i": 116,
+        "text": "and three times negative 2x",
+        "start": 279.919,
+        "duration": 4.56
+      },
+      {
+        "i": 117,
+        "text": "is negative 6x",
+        "start": 282.4,
+        "duration": 4.0
+      },
+      {
+        "i": 118,
+        "text": "in our next step we need to combine like",
+        "start": 284.479,
+        "duration": 4.16
+      },
+      {
+        "i": 119,
+        "text": "terms",
+        "start": 286.4,
+        "duration": 4.72
+      },
+      {
+        "i": 120,
+        "text": "4x plus negative 6x",
+        "start": 288.639,
+        "duration": 4.241
+      },
+      {
+        "i": 121,
+        "text": "that's negative 2x",
+        "start": 291.12,
+        "duration": 4.16
+      },
+      {
+        "i": 122,
+        "text": "so negative 2x plus 15",
+        "start": 292.88,
+        "duration": 4.24
+      },
+      {
+        "i": 123,
+        "text": "is equal to 13.",
+        "start": 295.28,
+        "duration": 3.359
+      },
+      {
+        "i": 124,
+        "text": "next let's subtract both sides by",
+        "start": 297.12,
+        "duration": 6.639
+      },
+      {
+        "i": 125,
+        "text": "negative 13 or by 13 rather",
+        "start": 298.639,
+        "duration": 5.12
+      },
+      {
+        "i": 126,
+        "text": "so",
+        "start": 304.08,
+        "duration": 2.24
+      },
+      {
+        "i": 127,
+        "text": "actually",
+        "start": 306.56,
+        "duration": 2.4
+      },
+      {
+        "i": 128,
+        "text": "i want to subtract it by 15 not by 13.",
+        "start": 309.199,
+        "duration": 7.041
+      },
+      {
+        "i": 129,
+        "text": "that's what i meant to say",
+        "start": 313.36,
+        "duration": 2.88
+      },
+      {
+        "i": 130,
+        "text": "so this will cancel",
+        "start": 316.72,
+        "duration": 5.44
+      },
+      {
+        "i": 131,
+        "text": "negative 2x is equal to 13 minus 15",
+        "start": 319.039,
+        "duration": 4.801
+      },
+      {
+        "i": 132,
+        "text": "which is negative 2.",
+        "start": 322.16,
+        "duration": 3.36
+      },
+      {
+        "i": 133,
+        "text": "now let's divide both sides by negative",
+        "start": 323.84,
+        "duration": 3.12
+      },
+      {
+        "i": 134,
+        "text": "two",
+        "start": 325.52,
+        "duration": 3.76
+      },
+      {
+        "i": 135,
+        "text": "negative two divided by itself",
+        "start": 326.96,
+        "duration": 4.48
+      },
+      {
+        "i": 136,
+        "text": "is equal to one",
+        "start": 329.28,
+        "duration": 4.639
+      },
+      {
+        "i": 137,
+        "text": "so x is one now that we have the value",
+        "start": 331.44,
+        "duration": 4.8
+      },
+      {
+        "i": 138,
+        "text": "of x let's plug into the first equation",
+        "start": 333.919,
+        "duration": 5.041
+      },
+      {
+        "i": 139,
+        "text": "to get the value of y",
+        "start": 336.24,
+        "duration": 5.36
+      },
+      {
+        "i": 140,
+        "text": "so five minus two times one",
+        "start": 338.96,
+        "duration": 4.56
+      },
+      {
+        "i": 141,
+        "text": "two times one is two",
+        "start": 341.6,
+        "duration": 4.319
+      },
+      {
+        "i": 142,
+        "text": "and five minus two is three",
+        "start": 343.52,
+        "duration": 4.56
+      },
+      {
+        "i": 143,
+        "text": "so y is equal to three",
+        "start": 345.919,
+        "duration": 4.161
+      },
+      {
+        "i": 144,
+        "text": "therefore the solution to this system of",
+        "start": 348.08,
+        "duration": 3.52
+      },
+      {
+        "i": 145,
+        "text": "equations",
+        "start": 350.08,
+        "duration": 4.559
+      },
+      {
+        "i": 146,
+        "text": "is one comma three",
+        "start": 351.6,
+        "duration": 3.039
+      },
+      {
+        "i": 147,
+        "text": "now what about this example let's say y",
+        "start": 355.199,
+        "duration": 6.241
+      },
+      {
+        "i": 148,
+        "text": "is equal to three x plus two",
+        "start": 358.4,
+        "duration": 4.88
+      },
+      {
+        "i": 149,
+        "text": "and also y",
+        "start": 361.44,
+        "duration": 5.44
+      },
+      {
+        "i": 150,
+        "text": "is equal to seven x minus six",
+        "start": 363.28,
+        "duration": 6.4
+      },
+      {
+        "i": 151,
+        "text": "how can we use substitution",
+        "start": 366.88,
+        "duration": 6.24
+      },
+      {
+        "i": 152,
+        "text": "to solve for x and y",
+        "start": 369.68,
+        "duration": 5.6
+      },
+      {
+        "i": 153,
+        "text": "well we can replace this y",
+        "start": 373.12,
+        "duration": 4.079
+      },
+      {
+        "i": 154,
+        "text": "with three x plus two",
+        "start": 375.28,
+        "duration": 5.52
+      },
+      {
+        "i": 155,
+        "text": "because y equals three x plus two so",
+        "start": 377.199,
+        "duration": 5.761
+      },
+      {
+        "i": 156,
+        "text": "three x plus two is therefore equal to",
+        "start": 380.8,
+        "duration": 4.72
+      },
+      {
+        "i": 157,
+        "text": "seven x minus six",
+        "start": 382.96,
+        "duration": 4.64
+      },
+      {
+        "i": 158,
+        "text": "and now let's find a value of x",
+        "start": 385.52,
+        "duration": 4.32
+      },
+      {
+        "i": 159,
+        "text": "so let's begin by adding six to both",
+        "start": 387.6,
+        "duration": 3.52
+      },
+      {
+        "i": 160,
+        "text": "sides",
+        "start": 389.84,
+        "duration": 3.76
+      },
+      {
+        "i": 161,
+        "text": "and simultaneously let's add",
+        "start": 391.12,
+        "duration": 6.639
+      },
+      {
+        "i": 162,
+        "text": "or let's subtract both sides by three x",
+        "start": 393.6,
+        "duration": 4.159
+      },
+      {
+        "i": 163,
+        "text": "negative six plus six is zero",
+        "start": 397.84,
+        "duration": 4.56
+      },
+      {
+        "i": 164,
+        "text": "three x minus three x is zero on the",
+        "start": 400.16,
+        "duration": 4.56
+      },
+      {
+        "i": 165,
+        "text": "left two plus six is eight and on the",
+        "start": 402.4,
+        "duration": 5.519
+      },
+      {
+        "i": 166,
+        "text": "right seven x minus three x is four x 4x",
+        "start": 404.72,
+        "duration": 5.84
+      },
+      {
+        "i": 167,
+        "text": "next let's divide both sides by 4.",
+        "start": 407.919,
+        "duration": 5.28
+      },
+      {
+        "i": 168,
+        "text": "8 divided by 4 is 2",
+        "start": 410.56,
+        "duration": 3.84
+      },
+      {
+        "i": 169,
+        "text": "so x",
+        "start": 413.199,
+        "duration": 2.881
+      },
+      {
+        "i": 170,
+        "text": "is equal to 2.",
+        "start": 414.4,
+        "duration": 3.04
+      },
+      {
+        "i": 171,
+        "text": "now let's plug it into the first",
+        "start": 416.08,
+        "duration": 3.2
+      },
+      {
+        "i": 172,
+        "text": "equation",
+        "start": 417.44,
+        "duration": 3.199
+      },
+      {
+        "i": 173,
+        "text": "you can also plug it into the second",
+        "start": 419.28,
+        "duration": 2.319
+      },
+      {
+        "i": 174,
+        "text": "equation",
+        "start": 420.639,
+        "duration": 3.601
+      },
+      {
+        "i": 175,
+        "text": "three times two plus two",
+        "start": 421.599,
+        "duration": 4.961
+      },
+      {
+        "i": 176,
+        "text": "three times two is six six plus two is",
+        "start": 424.24,
+        "duration": 4.079
+      },
+      {
+        "i": 177,
+        "text": "eight",
+        "start": 426.56,
+        "duration": 3.919
+      },
+      {
+        "i": 178,
+        "text": "if you plug it into the second equation",
+        "start": 428.319,
+        "duration": 4.481
+      },
+      {
+        "i": 179,
+        "text": "it's going to be seven times two minus",
+        "start": 430.479,
+        "duration": 3.681
+      },
+      {
+        "i": 180,
+        "text": "six",
+        "start": 432.8,
+        "duration": 3.92
+      },
+      {
+        "i": 181,
+        "text": "seven times two is fourteen fourteen",
+        "start": 434.16,
+        "duration": 4.08
+      },
+      {
+        "i": 182,
+        "text": "minus six is eight",
+        "start": 436.72,
+        "duration": 3.68
+      },
+      {
+        "i": 183,
+        "text": "so you get the same answer so y equals",
+        "start": 438.24,
+        "duration": 3.28
+      },
+      {
+        "i": 184,
+        "text": "eight",
+        "start": 440.4,
+        "duration": 3.6
+      },
+      {
+        "i": 185,
+        "text": "so the answer is two comma eight",
+        "start": 441.52,
+        "duration": 4.239
+      },
+      {
+        "i": 186,
+        "text": "as an ordered pair",
+        "start": 444.0,
+        "duration": 5.28
+      },
+      {
+        "i": 187,
+        "text": "that's the solution to the equation",
+        "start": 445.759,
+        "duration": 3.521
+      },
+      {
+        "i": 188,
+        "text": "now here's another example",
+        "start": 449.36,
+        "duration": 4.959
+      },
+      {
+        "i": 189,
+        "text": "4x plus 2y",
+        "start": 451.68,
+        "duration": 4.32
+      },
+      {
+        "i": 190,
+        "text": "is equal to 14",
+        "start": 454.319,
+        "duration": 5.041
+      },
+      {
+        "i": 191,
+        "text": "and also uh 3x minus 5y",
+        "start": 456.0,
+        "duration": 5.84
+      },
+      {
+        "i": 192,
+        "text": "let's say that's equal to negative 22.",
+        "start": 459.36,
+        "duration": 4.08
+      },
+      {
+        "i": 193,
+        "text": "what can we do",
+        "start": 461.84,
+        "duration": 3.199
+      },
+      {
+        "i": 194,
+        "text": "to solve for x and y how can we use",
+        "start": 463.44,
+        "duration": 3.84
+      },
+      {
+        "i": 195,
+        "text": "substitution to get the answers",
+        "start": 465.039,
+        "duration": 4.641
+      },
+      {
+        "i": 196,
+        "text": "now typically when x and y are lying",
+        "start": 467.28,
+        "duration": 4.24
+      },
+      {
+        "i": 197,
+        "text": "like the way you see it i prefer to use",
+        "start": 469.68,
+        "duration": 3.44
+      },
+      {
+        "i": 198,
+        "text": "the elimination method",
+        "start": 471.52,
+        "duration": 3.359
+      },
+      {
+        "i": 199,
+        "text": "but sometimes you may be given a problem",
+        "start": 473.12,
+        "duration": 2.799
+      },
+      {
+        "i": 200,
+        "text": "like this and you need to use the",
+        "start": 474.879,
+        "duration": 2.961
+      },
+      {
+        "i": 201,
+        "text": "substitution method what you want to do",
+        "start": 475.919,
+        "duration": 3.84
+      },
+      {
+        "i": 202,
+        "text": "is solve for x or y",
+        "start": 477.84,
+        "duration": 3.28
+      },
+      {
+        "i": 203,
+        "text": "i think it's easier to solve for y in",
+        "start": 479.759,
+        "duration": 2.641
+      },
+      {
+        "i": 204,
+        "text": "the first equation",
+        "start": 481.12,
+        "duration": 3.12
+      },
+      {
+        "i": 205,
+        "text": "so let's do that",
+        "start": 482.4,
+        "duration": 3.12
+      },
+      {
+        "i": 206,
+        "text": "so i'm going to rewrite the equation",
+        "start": 484.24,
+        "duration": 3.28
+      },
+      {
+        "i": 207,
+        "text": "here",
+        "start": 485.52,
+        "duration": 3.679
+      },
+      {
+        "i": 208,
+        "text": "let's begin by",
+        "start": 487.52,
+        "duration": 4.079
+      },
+      {
+        "i": 209,
+        "text": "subtracting both sides by 4x",
+        "start": 489.199,
+        "duration": 4.641
+      },
+      {
+        "i": 210,
+        "text": "which is equivalent to taking the 4x",
+        "start": 491.599,
+        "duration": 3.6
+      },
+      {
+        "i": 211,
+        "text": "moving it from the left side to the",
+        "start": 493.84,
+        "duration": 2.72
+      },
+      {
+        "i": 212,
+        "text": "right side",
+        "start": 495.199,
+        "duration": 3.44
+      },
+      {
+        "i": 213,
+        "text": "on the left side 4x is positive on the",
+        "start": 496.56,
+        "duration": 4.479
+      },
+      {
+        "i": 214,
+        "text": "right side it's going to be negative",
+        "start": 498.639,
+        "duration": 4.321
+      },
+      {
+        "i": 215,
+        "text": "so therefore 2y",
+        "start": 501.039,
+        "duration": 5.521
+      },
+      {
+        "i": 216,
+        "text": "is equal to negative 4x plus 14.",
+        "start": 502.96,
+        "duration": 6.079
+      },
+      {
+        "i": 217,
+        "text": "now i'm going to divide both sides by 2",
+        "start": 506.56,
+        "duration": 4.72
+      },
+      {
+        "i": 218,
+        "text": "or basically everything by 2.",
+        "start": 509.039,
+        "duration": 5.44
+      },
+      {
+        "i": 219,
+        "text": "so y is equal to negative 2x",
+        "start": 511.28,
+        "duration": 5.6
+      },
+      {
+        "i": 220,
+        "text": "plus 7.",
+        "start": 514.479,
+        "duration": 4.56
+      },
+      {
+        "i": 221,
+        "text": "so now that i have y by itself in the",
+        "start": 516.88,
+        "duration": 4.8
+      },
+      {
+        "i": 222,
+        "text": "second equation i'm going to replace y",
+        "start": 519.039,
+        "duration": 5.92
+      },
+      {
+        "i": 223,
+        "text": "with negative two x plus seven",
+        "start": 521.68,
+        "duration": 4.96
+      },
+      {
+        "i": 224,
+        "text": "so let's substitute y with negative two",
+        "start": 524.959,
+        "duration": 3.041
+      },
+      {
+        "i": 225,
+        "text": "x plus seven",
+        "start": 526.64,
+        "duration": 3.04
+      },
+      {
+        "i": 226,
+        "text": "so three x",
+        "start": 528.0,
+        "duration": 3.279
+      },
+      {
+        "i": 227,
+        "text": "minus five",
+        "start": 529.68,
+        "duration": 4.32
+      },
+      {
+        "i": 228,
+        "text": "times negative two x plus 7",
+        "start": 531.279,
+        "duration": 5.761
+      },
+      {
+        "i": 229,
+        "text": "that's going to equal negative 22.",
+        "start": 534.0,
+        "duration": 5.12
+      },
+      {
+        "i": 230,
+        "text": "now let's distribute negative 5.",
+        "start": 537.04,
+        "duration": 5.12
+      },
+      {
+        "i": 231,
+        "text": "negative 5 times negative 2x",
+        "start": 539.12,
+        "duration": 6.8
+      },
+      {
+        "i": 232,
+        "text": "that's positive 10x",
+        "start": 542.16,
+        "duration": 3.76
+      },
+      {
+        "i": 233,
+        "text": "negative 5 times positive 7 that's equal",
+        "start": 546.0,
+        "duration": 6.16
+      },
+      {
+        "i": 234,
+        "text": "to negative 35.",
+        "start": 549.04,
+        "duration": 5.2
+      },
+      {
+        "i": 235,
+        "text": "so now let's combine like terms 3x and",
+        "start": 552.16,
+        "duration": 3.6
+      },
+      {
+        "i": 236,
+        "text": "10x",
+        "start": 554.24,
+        "duration": 3.599
+      },
+      {
+        "i": 237,
+        "text": "that's 13x",
+        "start": 555.76,
+        "duration": 3.6
+      },
+      {
+        "i": 238,
+        "text": "now in the next step",
+        "start": 557.839,
+        "duration": 6.0
+      },
+      {
+        "i": 239,
+        "text": "let's add 35 to both sides",
+        "start": 559.36,
+        "duration": 4.479
+      },
+      {
+        "i": 240,
+        "text": "negative 22 plus 35 is 13.",
+        "start": 564.16,
+        "duration": 7.44
+      },
+      {
+        "i": 241,
+        "text": "so 13x equals 13.",
+        "start": 568.399,
+        "duration": 7.44
+      },
+      {
+        "i": 242,
+        "text": "now let's divide both sides by 13.",
+        "start": 571.6,
+        "duration": 5.76
+      },
+      {
+        "i": 243,
+        "text": "we can see that x",
+        "start": 575.839,
+        "duration": 3.361
+      },
+      {
+        "i": 244,
+        "text": "is equal to one",
+        "start": 577.36,
+        "duration": 3.919
+      },
+      {
+        "i": 245,
+        "text": "now the next thing we need to do is take",
+        "start": 579.2,
+        "duration": 4.4
+      },
+      {
+        "i": 246,
+        "text": "that value plug it into that equation to",
+        "start": 581.279,
+        "duration": 4.641
+      },
+      {
+        "i": 247,
+        "text": "get y",
+        "start": 583.6,
+        "duration": 2.32
+      },
+      {
+        "i": 248,
+        "text": "so negative two times one",
+        "start": 586.24,
+        "duration": 4.08
+      },
+      {
+        "i": 249,
+        "text": "plus seven negative two times one is",
+        "start": 588.72,
+        "duration": 2.88
+      },
+      {
+        "i": 250,
+        "text": "negative two",
+        "start": 590.32,
+        "duration": 3.199
+      },
+      {
+        "i": 251,
+        "text": "negative two plus seven",
+        "start": 591.6,
+        "duration": 3.359
+      },
+      {
+        "i": 252,
+        "text": "is five",
+        "start": 593.519,
+        "duration": 2.481
+      },
+      {
+        "i": 253,
+        "text": "so y",
+        "start": 594.959,
+        "duration": 2.481
+      },
+      {
+        "i": 254,
+        "text": "is equal to five",
+        "start": 596.0,
+        "duration": 3.2
+      },
+      {
+        "i": 255,
+        "text": "therefore the solution as an ordered",
+        "start": 597.44,
+        "duration": 2.959
+      }
+    ],
+    "topic_start": 179.599,
+    "topic_end": 600.399
+  },
+  {
+    "video_id": "oKqtgz2eo-Y",
+    "node_id": "N01",
+    "node_title": "System of Equations Solving",
+    "topic_id": "T03",
+    "topic": "Conclusion",
+    "items": [
+      {
+        "i": 256,
+        "text": "pair",
+        "start": 599.2,
+        "duration": 3.68
+      },
+      {
+        "i": 257,
+        "text": "is one comma five",
+        "start": 600.399,
+        "duration": 5.44
+      },
+      {
+        "i": 258,
+        "text": "that's the answer",
+        "start": 602.88,
+        "duration": 2.959
+      },
+      {
+        "i": 259,
+        "text": "you",
+        "start": 625.92,
+        "duration": 2.08
+      }
+    ],
+    "topic_start": 599.2,
+    "topic_end": 628.0
+  }
+]

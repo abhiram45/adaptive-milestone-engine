@@ -1,0 +1,2 @@
+"""Initial quiz page."""
+

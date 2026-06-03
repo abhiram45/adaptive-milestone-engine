@@ -1,0 +1,32 @@
+{
+  "topic": "Linear Algebra",
+  "current_level": 7,
+  "target_milestone": null,
+  "strengths": [
+    "Vector Operations",
+    "Matrix Determinants",
+    "Linear Combinations",
+    "Eigenvalue Concepts"
+  ],
+  "weaknesses": [
+    "System of Equations Solving"
+  ],
+  "improvement_areas": [
+    "System of Equations Solving"
+  ],
+  "milestone_history": [
+    {
+      "milestone_id": 1,
+      "start_level": 8,
+      "target_level": 10,
+      "post_score": 4.0,
+      "completed": true,
+      "report": "You scored 4.0/10. Some concepts proved challenging. To build a strong foundation, we recommend stepping back to Level 7 to reinforce these core concepts before moving up."
+    }
+  ],
+  "selected_branch": "youtube",
+  "completed_nodes": [],
+  "branch_history": [
+    "youtube"
+  ]
+}

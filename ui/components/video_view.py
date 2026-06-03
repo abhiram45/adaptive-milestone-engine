@@ -1,0 +1,2 @@
+"""Video view component."""
+

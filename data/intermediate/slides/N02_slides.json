@@ -1,0 +1,66 @@
+{
+  "node_id": "N02",
+  "title": "Backpropagation Mechanics",
+  "slides": [
+    {
+      "slide_id": "S01",
+      "title": "Backpropagation Overview",
+      "bullets": [
+        "Purpose: Compute gradients for weight updates",
+        "Steps: Forward pass → loss calculation → backward pass",
+        "Key component: Chain rule for error propagation"
+      ],
+      "speaker_notes": "Introduce backpropagation as the mechanism for training neural networks through gradient descent."
+    },
+    {
+      "slide_id": "S02",
+      "title": "Chain Rule in Backprop",
+      "bullets": [
+        "∂L/∂w = ∂L/∂y * ∂y/∂z * ∂z/∂w",
+        "Derivatives of activation functions (e.g., sigmoid, ReLU)",
+        "Layer-wise computation from output to input"
+      ],
+      "speaker_notes": "Explain how the chain rule decomposes complex gradients into manageable parts."
+    },
+    {
+      "slide_id": "S03",
+      "title": "Forward Pass",
+      "bullets": [
+        "Compute activations layer by layer",
+        "Final output compared to true label",
+        "Loss function evaluated (e.g., MSE, cross-entropy)"
+      ],
+      "speaker_notes": "Demonstrate the forward pass flow from input to output."
+    },
+    {
+      "slide_id": "S04",
+      "title": "Backward Pass",
+      "bullets": [
+        "Start with output error (delta)",
+        "Propagate error through layers",
+        "Compute gradients for each weight"
+      ],
+      "speaker_notes": "Walk through error propagation from output to input layers."
+    },
+    {
+      "slide_id": "S05",
+      "title": "Weight Update",
+      "bullets": [
+        "Gradient descent formula: w = w - η*∂L/∂w",
+        "Learning rate (η) controls update size",
+        "Iterative process for convergence"
+      ],
+      "speaker_notes": "Show how gradients drive weight adjustments to minimize loss."
+    },
+    {
+      "slide_id": "S06",
+      "title": "Role in Training",
+      "bullets": [
+        "Enables optimization of complex models",
+        "Requires differentiable activation functions",
+        "Critical for deep networks with many layers"
+      ],
+      "speaker_notes": "Highlight backpropagation's importance in training deep learning models."
+    }
+  ]
+}

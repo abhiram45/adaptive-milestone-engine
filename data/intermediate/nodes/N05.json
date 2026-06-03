@@ -1,0 +1,80 @@
+{
+  "node_id": "N05",
+  "title": "Reinforcement: Eigenvalues and Trace",
+  "one_line_goal": "Deepen understanding of eigenvalues, trace, and matrix properties",
+  "section_writeup_md": "Eigenvalues and trace are fundamental concepts in linear algebra. The **eigenvalue** of a matrix $ A $ is a scalar $ \\lambda $ such that $ Ax = \\lambda x $ for a non-zero vector $ x $. The **trace** of a matrix is the sum of its diagonal elements and equals the sum of its eigenvalues. Key properties: trace is invariant under similarity transformations, and eigenvalues are sensitive to matrix perturbations. Common misconceptions include confusing trace with determinant or assuming eigenvalues are always real.",
+  "misconceptions": [
+    {
+      "title": "Trace equals determinant",
+      "correction": "Trace is the sum of eigenvalues, while determinant is the product. For a 2x2 matrix, trace = $ a + d $, determinant = $ ad - bc $."
+    },
+    {
+      "title": "Eigenvalues are always real",
+      "correction": "Eigenvalues can be complex (e.g., for rotation matrices), but their sum (trace) and product (determinant) are real."
+    }
+  ],
+  "worked_examples": [
+    {
+      "title": "Eigenvalue Calculation",
+      "problem": "Find eigenvalues of $ A = \\begin{bmatrix} 2 & 1 \\\\ 1 & 3 \\end{bmatrix} $.",
+      "solution": "Compute $ \\det(A - \\lambda I) = 0 $: $ (2-\\lambda)(3-\\lambda) - 1 = 0 $. Solve: $ \\lambda^2 -5\\lambda +5 = 0 $, so $ \\lambda = [5 \\pm \\sqrt{5}]/2 $."
+    },
+    {
+      "title": "Trace and Eigenvalues",
+      "problem": "Matrix $ B = \\begin{bmatrix} 1 & 2 & 3 \\\\ 0 & 4 & 5 \\\\ 0 & 0 & 6 \\end{bmatrix} $ has trace 11. What are its eigenvalues?",
+      "solution": "Since it's upper triangular, eigenvalues are diagonal entries: 1, 4, 6. Sum: 1+4+6=11 (matches trace)."
+    }
+  ],
+  "slide_deck": {
+    "slides": [
+      {
+        "slide_id": "S01",
+        "title": "Key Definitions",
+        "bullets": [
+          "Eigenvalue: $ Ax = \\lambda x $",
+          "Trace: sum of diagonal elements",
+          "Trace = sum of eigenvalues"
+        ],
+        "speaker_notes": "Introduce core definitions and their relationship."
+      },
+      {
+        "slide_id": "S02",
+        "title": "Properties",
+        "bullets": [
+          "Trace is invariant under similarity transforms",
+          "Eigenvalues of $ A^T $ are same as $ A $",
+          "Trace of $ AB $ = Trace of $ BA $"
+        ],
+        "speaker_notes": "Highlight key properties and their implications."
+      },
+      {
+        "slide_id": "S03",
+        "title": "Example Analysis",
+        "bullets": [
+          "Matrix $ C = \\begin{bmatrix} 0 & -1 \\\\ 1 & 0 \\end{bmatrix} $: trace 0, eigenvalues $ \\pm i $",
+          "Trace of $ C^2 = \\begin{bmatrix} -1 & 0 \\\\ 0 & -1 \\end{bmatrix} $ is -2"
+        ],
+        "speaker_notes": "Demonstrate complex eigenvalues and trace invariance."
+      }
+    ]
+  },
+  "narration": {
+    "segments": [
+      {
+        "segment_id": "SEG01",
+        "slide_id": "S01",
+        "text": "Let's begin by defining eigenvalues and trace. An eigenvalue λ satisfies Ax = λx, meaning the matrix scales the vector x by λ. The trace is the sum of diagonal elements, which equals the sum of eigenvalues. This relationship is crucial for matrix analysis."
+      },
+      {
+        "segment_id": "SEG02",
+        "slide_id": "S02",
+        "text": "Now, let's explore properties. The trace remains unchanged under similarity transformations, which is vital for diagonalization. Also, the trace of AB equals the trace of BA, even when AB and BA are different sizes. This property is often used in simplifying calculations."
+      },
+      {
+        "segment_id": "SEG03",
+        "slide_id": "S03",
+        "text": "Let's analyze an example. For matrix C, the trace is zero, but eigenvalues are imaginary. This shows eigenvalues can be complex. When we square C, the trace becomes -2, demonstrating how trace behaves under matrix operations."
+      }
+    ]
+  }
+}

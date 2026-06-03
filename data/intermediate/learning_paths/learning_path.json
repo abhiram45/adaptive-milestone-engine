@@ -1,0 +1,57 @@
+{
+  "topic": "Linear Algebra",
+  "current_level": 8,
+  "target_level": 10,
+  "nodes": [
+    {
+      "id": "N01",
+      "title": "System of Equations Solving",
+      "one_line_goal": "Master techniques for solving linear systems using substitution, elimination, and matrix methods",
+      "prereqs": []
+    },
+    {
+      "id": "N02",
+      "title": "Matrix Methods for Systems",
+      "one_line_goal": "Apply matrix operations (row reduction, inverse matrices) to solve systems efficiently",
+      "prereqs": [
+        "N01"
+      ]
+    },
+    {
+      "id": "N03",
+      "title": "Linear Transformations",
+      "one_line_goal": "Understand how matrices represent linear transformations and their geometric interpretations",
+      "prereqs": [
+        "N02"
+      ]
+    },
+    {
+      "id": "N04",
+      "title": "Eigenvalue Reinforcement",
+      "one_line_goal": "Reinforce eigenvalue concepts through applications in system dynamics and matrix analysis",
+      "prereqs": [
+        "N03"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "N01",
+      "to": "N02"
+    },
+    {
+      "from": "N02",
+      "to": "N03"
+    },
+    {
+      "from": "N03",
+      "to": "N04"
+    }
+  ],
+  "suggested_order": [
+    "N01",
+    "N02",
+    "N03",
+    "N04"
+  ]
+}

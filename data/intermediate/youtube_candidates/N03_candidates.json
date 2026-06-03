@@ -1,0 +1,66 @@
+{
+  "node_id": "N03",
+  "node_title": "Linear Transformations",
+  "candidates": [
+    {
+      "video_id": "kYB8IZa5AuE",
+      "title": "Linear transformations and matrices | Chapter 3, Essence of linear algebra",
+      "description": "Quite possibly the most important idea for understanding linear algebra.\nHelp fund future projects: https://www.patreon.com/3blue1brown\nAn equally valuable form of support is to simply share some of the videos.\nHome page: https://www.3blue1brown.com\n\nFull series: http://3b1b.co/eola\n\nFuture series like this are funded by the community, through Patreon, where supporters get early access as the series is being produced.\nhttp://3b1b.co/support\n\nThanks to these viewers for their contributions to translations\nHebrew: Omer Tuchfeld\nSpanish: Juan Carlos Largo\nVietnamese: @ngvutuan2811\n\n------------------\n\n3blue1brown is a channel about animating math, in all senses of the word animate.  And you know the drill with YouTube, if you want to stay posted about new videos, subscribe, and click the bell to receive notifications (if you're into that).\n\nIf you are new to this channel and want to see more, a good place to start is this playlist: https://goo.gl/WmnCQZ\n\nVarious social media stuffs:\nWebsite: https://www.3blue1brown.com\nTwitter: https://twitter.com/3Blue1Brown\nPatreon: https://patreon.com/3blue1brown\nFacebook: https://www.facebook.com/3blue1brown\nReddit: https://www.reddit.com/r/3Blue1Brown",
+      "channel_title": "3Blue1Brown",
+      "published_at": "2016-08-07T21:39:19Z",
+      "duration": "PT10M59S",
+      "viewCount": 6840178,
+      "likeCount": 145078,
+      "commentCount": 4889,
+      "url": "https://www.youtube.com/watch?v=kYB8IZa5AuE"
+    },
+    {
+      "video_id": "rHLEWRxRGiM",
+      "title": "Three-dimensional linear transformations | Chapter 5, Essence of linear algebra",
+      "description": "What do 3d linear transformations look like?\nHelp fund future projects: https://www.patreon.com/3blue1brown\nAn equally valuable form of support is to simply share some of the videos.\nHome page: https://www.3blue1brown.com/\n\nFull series: http://3b1b.co/eola\n\nFuture series like this are funded by the community, through Patreon, where supporters get early access as the series is being produced.\nhttp://3b1b.co/support\n\nThanks to these viewers for their contributions to translations\nHebrew: Omer Tuchfeld\n\n------------------\n\n3blue1brown is a channel about animating math, in all senses of the word animate.  And you know the drill with YouTube, if you want to stay posted about new videos, subscribe, and click the bell to receive notifications (if you're into that).\n\nIf you are new to this channel and want to see more, a good place to start is this playlist: https://goo.gl/WmnCQZ\n\nVarious social media stuffs:\nWebsite: https://www.3blue1brown.com\nTwitter: https://twitter.com/3Blue1Brown\nPatreon: https://patreon.com/3blue1brown\nFacebook: https://www.facebook.com/3blue1brown\nReddit: https://www.reddit.com/r/3Blue1Brown",
+      "channel_title": "3Blue1Brown",
+      "published_at": "2016-08-09T22:01:39Z",
+      "duration": "PT4M46S",
+      "viewCount": 2601522,
+      "likeCount": 46324,
+      "commentCount": 830,
+      "url": "https://www.youtube.com/watch?v=rHLEWRxRGiM"
+    },
+    {
+      "video_id": "4PCktDZJH8E",
+      "title": "Linear transformations | Matrix transformations | Linear Algebra | Khan Academy",
+      "description": "Introduction to linear transformations\n\nWatch the next lesson: https://www.khanacademy.org/math/linear-algebra/matrix_transformations/linear_transformations/v/matrix-vector-products-as-linear-transformations?utm_source=YT&utm_medium=Desc&utm_campaign=LinearAlgebra\n\nMissed the previous lesson? \nhttps://www.khanacademy.org/math/linear-algebra/matrix_transformations/linear_transformations/v/vector-transformations?utm_source=YT&utm_medium=Desc&utm_campaign=LinearAlgebra\n\nLinear Algebra on Khan Academy: Have you ever wondered what the difference is between speed and velocity? Ever try to visualize in four dimensions or six or seven? Linear algebra describes things in two dimensions, but many of the concepts can be extended into three, four or more. Linear algebra implies two dimensional reasoning, however, the concepts covered in linear algebra provide the basis for multi-dimensional representations of mathematical reasoning. Matrices, vectors, vector spaces, transformations, eigenvectors/values all help us to visualize and understand multi dimensional concepts. This is an advanced course normally taken by science or engineering majors after taking at least two semesters of calculus (although calculus really isn't a prereq) so don't confuse this with regular high school algebra.\n\nAbout Khan Academy: Khan Academy offers practice exercises, instructional videos, and a personalized learning dashboard that empower learners to study at their own pace in and outside of the classroom. We tackle math, science, computer programming, history, art history, economics, and more. Our math missions guide learners from kindergarten to calculus using state-of-the-art, adaptive technology that identifies strengths and learning gaps. We've also partnered with institutions like NASA, The Museum of Modern Art, The California Academy of Sciences, and MIT to offer specialized content.\n\nFor free. For everyone. Forever. #YouCanLearnAnything\n\nSubscribe to KhanAcademy’s Linear Algebra channel:: https://www.youtube.com/channel/UCGYSKl6e3HM0PP7QR35Crug?sub_confirmation=1\nSubscribe to KhanAcademy: https://www.youtube.com/subscription_center?add_user=khanacademy",
+      "channel_title": "Khan Academy",
+      "published_at": "2009-10-20T21:17:59Z",
+      "duration": "PT13M52S",
+      "viewCount": 1808435,
+      "likeCount": 9868,
+      "commentCount": 239,
+      "url": "https://www.youtube.com/watch?v=4PCktDZJH8E"
+    },
+    {
+      "video_id": "is1cg5yhdds",
+      "title": "Linear Transformations on Vector Spaces",
+      "description": "Remember when we learned about functions in algebra? Now we will learn something analogous for linear algebra, linear transformations. These take in some input vector and spit out something else. Let's learn how to use these!\n\nScript by Howard Whittle\n\nWatch the whole Mathematics playlist: http://bit.ly/ProfDaveMath\n\nClassical Physics Tutorials: http://bit.ly/ProfDavePhysics1\nModern Physics Tutorials: http://bit.ly/ProfDavePhysics2\nGeneral Chemistry Tutorials: http://bit.ly/ProfDaveGenChem\nOrganic Chemistry Tutorials: http://bit.ly/ProfDaveOrgChem\nBiochemistry Tutorials: http://bit.ly/ProfDaveBiochem\nBiology Tutorials: http://bit.ly/ProfDaveBio\n\nEMAIL► ProfessorDaveExplains@gmail.com\nPATREON► http://patreon.com/ProfessorDaveExplains\n\nCheck out \"Is This Wi-Fi Organic?\", my book on disarming pseudoscience!\nAmazon: https://amzn.to/2HtNpVH\nBookshop: https://bit.ly/39cKADM\n\rBarnes and Noble: https://bit.ly/3pUjmrn \nBook Depository: http://bit.ly/3aOVDlT",
+      "channel_title": "Professor Dave Explains",
+      "published_at": "2019-05-15T16:24:53Z",
+      "duration": "PT9M11S",
+      "viewCount": 390287,
+      "likeCount": 7554,
+      "commentCount": 157,
+      "url": "https://www.youtube.com/watch?v=is1cg5yhdds"
+    },
+    {
+      "video_id": "jKamOMWqjm0",
+      "title": "Linear Transformation | Linear Algebra | Concept & Examples By GP Sir",
+      "description": "Linear Transformation | Linear Algebra | Concept & Examples By GP Sir\n----------------------------------------------------------------------------\nwill help Engineering students understand the following topics of Engineering Mathematics for the GATE Examination.\n\n#LinearAlgebra #VectorSpace #PropertiesOfVectorSpace \n #EngineeringMahemaics #BSCMaths  #GATE #IITJAM #csirnet \n\nTimestamps:-\n0:00-Introduction \n0:22-Linear Transformation \n04:17-1st question & Solution of Transformation \n07:08-2nd question & Solution of Transformation \n09:50-3rd question & Solution of Transformation \n12:28-4th question & Solution of Transformation\n14:06-5th question & Solution of Transformation\n15:41-Some proofs\n18:42-Outro\n\nGet CSIR NET, IIT JAM, GATE, RPSC Courses, Test Series, Video Lectures, etc on our Mathscare App - \n\n👉 Linear Algebra 2.0 - https://www.youtube.com/playlist?list=PLU6SqdYcYsfJRZEK4BpuufOlIrQzWm-nP\n👉 Android - https://play.google.com/store/apps/details?id=com.mathscare.app\n👉 IOS - https://apps.apple.com/in/app/mathscare/id6467857729\n🔹 Telegram Channel - https://telegram.me/mathsbygpsir\n🔹WhatsApp Channel - https://whatsapp.com/channel/0029Va52c3u5q08jHbUGLO3q\n\n📚Buy our Best-Selling Books !!\n\n🔹 Short Notes Booklet for CSIR NET, IIT JAM, GATE, CUET PG, etc\nLink - https://app.mathscare.com/courses/537077\n\n 🔹 Combat Test Series General Aptitude for CSIR NET, GATE & CUET\nLink - https://app.mathscare.com/courses/537069\n\n 🔹 Advanced Combat Test Series for IIT-JAM and CUET Mathematics\nLink - https://app.mathscare.com/courses/537052\n\n 🔹 Combat Test Series CSIR-NET/ JRF Mathematics\nLink - https://app.mathscare.com/courses/537074\n\n🔹 CSIR NET Combo of 3 - https://app.mathscare.com/courses/538681\n🔹 CSIR NET Combo of 2 - https://app.mathscare.com/courses/538687\n🔹 IIT JAM Combo of 2 - https://app.mathscare.com/courses/538693\n\nOur Other Channels - \n🔹Dr. Gajendra Purohit - https://www.youtube.com/channel/UC_4NoVAkQzeSaxCgm-to25A\n🔹Dr.Gajendra Purohit - GATE / IIT JAM / CSIR NET - https://www.youtube.com/channel/UCrOmFbHgf_k4pk-jYRmyhjw\n\n🔸🔹🔸🔹🔸🔹🔸🔹🔸🔹🔸🔹🔸🔹🔸🔹🔸🔹🔸🔹🔸🔹🔸🔹🔸🔹🔸🔹🔸🔹🔸\n\n👤 My Social Media Handles \n📌 GP Sir Instagram: https://www.instagram.com/dr.gajendrapurohit \n📌 GP Sir Facebook Page: https://www.facebook.com/drgpsir\n📌 Join GP Sir Telegram Group:- https://telegram.me/mathsbygpsir \n📌 Website: https://www.mathscare.com/\n📌 LinkedIn: https://www.linkedin.com/in/dr-gajendra-purohit/\n📌App: https://play.google.com/store/apps/details?id=com.mathscare.app\n\n\n\n📚 Following Topics Are Also Available in Hindi 📚\n📒Linear Algebra: https://bit.ly/3qMKgB0 \n📕Abstract Algebra Lectures: https://bit.ly/3rOh0uS\n📗Real Analysis: https://bit.ly/3tetewY\n📘Complex Analysis: https://bit.ly/3vnBk8D\n📙Differential Equation: https://bit.ly/38FnAMH \n📒Partial Differentiation: https://bit.ly/3tkNaOV\n📕Numerical Analysis: https://bit.ly/3vrlEkA\n📗Operation Research: https://bit.ly/3cvBxOq\n📘Statistics & Probability: https://bit.ly/3qMf3hf\n📙Integral Calculus: https://bit.ly/3qIOtFz \n📒Differential Calculus: https://bit.ly/3bM9CKT \n📕Multivariable Calculus: https://bit.ly/3qOsEEA \n📗Vector Calculus: https://bit.ly/2OvpEjv \n\n\nThanks For Watching My Video 🙏🏻\nLike, Share & Subscribe 💯\nDr.Gajendra Purohit",
+      "channel_title": "Dr.Gajendra Purohit",
+      "published_at": "2025-05-08T04:17:05Z",
+      "duration": "PT18M59S",
+      "viewCount": 130419,
+      "likeCount": 1642,
+      "commentCount": 42,
+      "url": "https://www.youtube.com/watch?v=jKamOMWqjm0"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "node_id": "N02",
+  "node_title": "Matrix Methods for Systems",
+  "candidates": [
+    {
+      "video_id": "VmN19GVAqqM",
+      "title": "Solution of system of equations by matrix method",
+      "description": "Solution of system of equations by matrix method",
+      "channel_title": "Mathematics Hub",
+      "published_at": "2023-06-23T00:24:21Z",
+      "duration": "PT5S",
+      "viewCount": 436525,
+      "likeCount": 1939,
+      "commentCount": 11,
+      "url": "https://www.youtube.com/watch?v=VmN19GVAqqM"
+    },
+    {
+      "video_id": "y6bVhgmy2rw",
+      "title": "Understanding Matrices and Matrix Notation",
+      "description": "In order to do linear algebra, we will have to know how to use matrices. So what's a matrix? It's just an array of numbers listed in a grid of particular dimensions that can represent the coefficients and constants from a system of linear equations. They're fun, I promise! Let's just start with some basics.\n\nWatch the whole Mathematics playlist: http://bit.ly/ProfDaveMath\n\nClassical Physics Tutorials: http://bit.ly/ProfDavePhysics1\nModern Physics Tutorials: http://bit.ly/ProfDavePhysics2\nGeneral Chemistry Tutorials: http://bit.ly/ProfDaveGenChem\nOrganic Chemistry Tutorials: http://bit.ly/ProfDaveOrgChem\nBiochemistry Tutorials: http://bit.ly/ProfDaveBiochem\nBiology Tutorials: http://bit.ly/ProfDaveBio\n\nEMAIL► ProfessorDaveExplains@gmail.com\nPATREON► http://patreon.com/ProfessorDaveExplains\n\nCheck out \"Is This Wi-Fi Organic?\", my book on disarming pseudoscience!\nAmazon: https://amzn.to/2HtNpVH\nBookshop: https://bit.ly/39cKADM\n\rBarnes and Noble: https://bit.ly/3pUjmrn \nBook Depository: http://bit.ly/3aOVDlT",
+      "channel_title": "Professor Dave Explains",
+      "published_at": "2018-09-26T15:36:51Z",
+      "duration": "PT5M26S",
+      "viewCount": 316608,
+      "likeCount": 6438,
+      "commentCount": 76,
+      "url": "https://www.youtube.com/watch?v=y6bVhgmy2rw"
+    },
+    {
+      "video_id": "YUjdyKhWt6E",
+      "title": "Linear Systems: Matrix Methods | MIT 18.03SC Differential Equations, Fall 2011",
+      "description": "Linear Systems: Matrix Methods\nInstructor: Lydia Bourouiba\nView the complete course: http://ocw.mit.edu/18-03SCF11\n\nLicense: Creative Commons BY-NC-SA\nMore information at http://ocw.mit.edu/terms\nMore courses at http://ocw.mit.edu",
+      "channel_title": "MIT OpenCourseWare",
+      "published_at": "2012-01-04T22:29:14Z",
+      "duration": "PT8M1S",
+      "viewCount": 284540,
+      "likeCount": 3181,
+      "commentCount": null,
+      "url": "https://www.youtube.com/watch?v=YUjdyKhWt6E"
+    },
+    {
+      "video_id": "KOwg6uSiMq0",
+      "title": "Thomas Algorithm | Solution for tri diagonal system of equations|Tri-Diagonal Matrix 4x4|Mathspedia|",
+      "description": "Thomas Algorithm | Solution for tri diagonal system of equations | Tri-Diagonal Matrix Algorithm Steps for 4x4 matrix |\nThe Thomas algorithm, also known as the tridiagonal matrix algorithm (TDMA) or the tri-diagonal solver, is a numerical method for solving systems of linear equations with tridiagonal coefficient matrices. A tridiagonal matrix is a special kind of sparse matrix that has non-zero entries only along the main diagonal, the diagonal above the main diagonal, and the diagonal below the main diagonal.\nThe general form of a tridiagonal system of equations is:\nAx=d ,where A is a tridiagonal matrix, x is the column vector of unknowns, and d is the column vector on the right-hand side.\n----------------------------------------------------------------------------------------------------------------------\nWelcome guys ✌\nFor any queries DM 👇\nhttps://www.instagram.com/abhijithambady_/\nSUBSCRIBE  👇\nhttps://www.youtube.com/c/MATHSPEDIAabhi?sub_confirmation=1\n🔊IF YOU UNDERSTOOD THE CONCEPT DO GIVE ONE LIKE👍\n🔊IF YOU HAVE ANY CLARIFICATION ABOUT THE CONCEPT\n PLEASE DO COMMENT💬\n🔊IF YOU WANT MORE VIDEOS IN FUTURE DO SUBSCRIBE🙏\n🔊IF YOU ARE FED UP WITH THE NOTIFICATION ALERT NO NEED TO PRESS 🔔 OR OTHERWISE DO PRESS 🔔\nAND ONE MORE THING THANKS FOR WATCHING VIDEO🙏\n--------------------------------------------------------------------------------------------------------------------------\n#mathspedia #Tridiagonalmatrices #4x4matrix\n#mathspedia \n#Linearsystems\n#engineeringmathematics\n#thomasalgorithm\n#tridiagonalsystemofequation\n#stepwiseexplanation",
+      "channel_title": "Mathspedia",
+      "published_at": "2023-12-17T12:30:15Z",
+      "duration": "PT21M4S",
+      "viewCount": 28581,
+      "likeCount": 367,
+      "commentCount": 11,
+      "url": "https://www.youtube.com/watch?v=KOwg6uSiMq0"
+    },
+    {
+      "video_id": "NLnPAAJi5V4",
+      "title": "PHYS 201 | Matrix Methods 1 - The Ray Vector",
+      "description": "Rather than complicated ray tracing or repeated use of the thin lens equation, there is a way to track light with matrices.  Here we get started by describing rays with a vector.\n-----Geometrical Optics playlist - https://www.youtube.com/playlist?list=PL9_sR6QqqcykEaDlDontokT4fT15uKygd\n-----Use the channel, or take the courses at edX - https://www.edx.org/course?search_query=hafner+ricex \n-----This material was produced by Rice Online - http://online.rice.edu",
+      "channel_title": "Professor Hafner",
+      "published_at": "2020-04-24T12:26:31Z",
+      "duration": "PT3M17S",
+      "viewCount": 5423,
+      "likeCount": 78,
+      "commentCount": 5,
+      "url": "https://www.youtube.com/watch?v=NLnPAAJi5V4"
+    }
+  ]
+}

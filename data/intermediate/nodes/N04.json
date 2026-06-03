@@ -1,0 +1,95 @@
+{
+  "node_id": "N04",
+  "title": "Eigenvalue Reinforcement",
+  "one_line_goal": "Reinforce eigenvalue concepts through applications in system dynamics and matrix analysis",
+  "section_writeup_md": "Eigenvalues are scalar values associated with linear transformations, representing the factor by which a vector scales during the transformation. In system dynamics, eigenvalues determine stability (e.g., real parts indicating damping). Key applications include principal component analysis, Markov chains, and differential equations. Misconceptions: Eigenvalues require square matrices (true), but eigenvectors are not unique (infinite multiples exist).",
+  "misconceptions": [
+    {
+      "title": "Eigenvalues are only for square matrices",
+      "correction": "Eigenvalues are defined for square matrices, but non-square matrices can have generalized eigenvalues in extended contexts."
+    },
+    {
+      "title": "Eigenvectors are unique for a given eigenvalue",
+      "correction": "Eigenvectors form a subspace; any non-zero scalar multiple of an eigenvector is also an eigenvector for the same eigenvalue."
+    }
+  ],
+  "worked_examples": [
+    {
+      "title": "Finding Eigenvalues of a 2x2 Matrix",
+      "problem": "Compute eigenvalues of [[2, 1], [1, 2]].",
+      "solution": "Characteristic equation: det([[2-λ, 1], [1, 2-λ]]) = (2-λ)^2 - 1 = λ² - 4λ + 3 = 0 → λ = 1, 3."
+    },
+    {
+      "title": "System Stability Analysis",
+      "problem": "Analyze stability of dx/dt = 2x - y, dy/dt = x + 2y. Find eigenvalues.",
+      "solution": "Matrix [[2, -1], [1, 2]] → characteristic equation λ² - 4λ + 3 = 0 → λ = 1, 3. Positive real parts indicate unstable system."
+    }
+  ],
+  "slide_deck": {
+    "slides": [
+      {
+        "slide_id": "S01",
+        "title": "Eigenvalue Definition",
+        "bullets": [
+          "Ax = λx: Eigenvalue equation",
+          "λ: scalar, x: eigenvector",
+          "Linear transformations preserve direction"
+        ],
+        "speaker_notes": "Introduce eigenvalues as scalars that scale eigenvectors during linear transformations."
+      },
+      {
+        "slide_id": "S02",
+        "title": "Characteristic Equation",
+        "bullets": [
+          "det(A - λI) = 0",
+          "Polynomial equation of degree n for n×n matrices",
+          "Roots are eigenvalues"
+        ],
+        "speaker_notes": "Explain how to derive eigenvalues via the characteristic polynomial."
+      },
+      {
+        "slide_id": "S03",
+        "title": "System Dynamics Example",
+        "bullets": [
+          "dx/dt = 2x - y",
+          "dy/dt = x + 2y",
+          "Eigenvalues determine system behavior"
+        ],
+        "speaker_notes": "Demonstrate how eigenvalues influence stability in differential equations."
+      },
+      {
+        "slide_id": "S04",
+        "title": "Common Misconceptions",
+        "bullets": [
+          "Eigenvalues require square matrices",
+          "Eigenvectors are not unique"
+        ],
+        "speaker_notes": "Address common misunderstandings to clarify concepts."
+      }
+    ]
+  },
+  "narration": {
+    "segments": [
+      {
+        "segment_id": "SEG01",
+        "slide_id": "S01",
+        "text": "Today, we'll reinforce eigenvalue concepts through real-world applications. Eigenvalues represent scaling factors in linear transformations, critical for analyzing system behavior."
+      },
+      {
+        "segment_id": "SEG02",
+        "slide_id": "S02",
+        "text": "To find eigenvalues, solve the characteristic equation det(A - λI) = 0. This polynomial's roots are the eigenvalues of the matrix."
+      },
+      {
+        "segment_id": "SEG03",
+        "slide_id": "S03",
+        "text": "In system dynamics, eigenvalues determine stability. For example, in differential equations, positive real parts indicate unstable systems, while negative parts suggest stability."
+      },
+      {
+        "segment_id": "SEG04",
+        "slide_id": "S04",
+        "text": "Remember: Eigenvalues are only defined for square matrices, and eigenvectors are not unique—they form a subspace with infinite solutions."
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "topic": "Linear Algebra",
+  "audience": "Pre-school children and professional string theorists",
+  "assumptions": [
+    "Already mathematically omniscient"
+  ],
+  "nodes": [
+    {
+      "id": "N01",
+      "title": "Abstract Topologies and Applied Tensor Calculus",
+      "one_line_goal": "Do things.",
+      "prereqs": []
+    },
+    {
+      "id": "N02",
+      "title": "What is the number 1?",
+      "one_line_goal": "Realize that one is a number.",
+      "prereqs": [
+        "N01"
+      ]
+    },
+    {
+      "id": "N03",
+      "title": "All of Matrix Algebra, Calculus, and Data Science",
+      "one_line_goal": "Learn absolutely everything all at once.",
+      "prereqs": [
+        "N02"
+      ]
+    },
+    {
+      "id": "N04",
+      "title": "What is the number 1? (Part 2)",
+      "one_line_goal": "Realize that one is a number again.",
+      "prereqs": [
+        "N03"
+      ]
+    },
+    {
+      "id": "N05",
+      "title": "End",
+      "one_line_goal": "Finish the node.",
+      "prereqs": [
+        "N04"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "N01",
+      "to": "N02"
+    },
+    {
+      "from": "N02",
+      "to": "N03"
+    },
+    {
+      "from": "N03",
+      "to": "N04"
+    },
+    {
+      "from": "N04",
+      "to": "N05"
+    }
+  ],
+  "suggested_order": [
+    "N01",
+    "N02",
+    "N03",
+    "N04",
+    "N05"
+  ]
+}

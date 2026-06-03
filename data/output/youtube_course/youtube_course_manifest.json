@@ -1,0 +1,51 @@
+{
+  "topic": "Linear Algebra",
+  "selected_branch": "youtube",
+  "mode": "youtube",
+  "nodes": [
+    {
+      "node_id": "N01",
+      "node_title": "System of Equations Solving",
+      "source_type": "youtube",
+      "candidates_path": "data/intermediate/youtube_candidates/N01_candidates.json",
+      "selected_video_path": "data/intermediate/selected_videos/N01_selected_video.json",
+      "normalized_input_path": "data/intermediate/transcripts/N01_normalized_input.json",
+      "model_output_raw_path": "data/intermediate/chunk_ranges/N01_model_output_raw.txt",
+      "topic_ranges_path": "data/intermediate/chunk_ranges/N01_topics_ranges.json",
+      "topics_path": "data/intermediate/chunks/N01_topics.json"
+    },
+    {
+      "node_id": "N02",
+      "node_title": "Matrix Methods for Systems",
+      "source_type": "youtube",
+      "candidates_path": "data/intermediate/youtube_candidates/N02_candidates.json",
+      "selected_video_path": "data/intermediate/selected_videos/N02_selected_video.json",
+      "normalized_input_path": "data/intermediate/transcripts/N02_normalized_input.json",
+      "model_output_raw_path": "data/intermediate/chunk_ranges/N02_model_output_raw.txt",
+      "topic_ranges_path": "data/intermediate/chunk_ranges/N02_topics_ranges.json",
+      "topics_path": "data/intermediate/chunks/N02_topics.json"
+    },
+    {
+      "node_id": "N03",
+      "node_title": "Linear Transformations",
+      "source_type": "youtube",
+      "candidates_path": "data/intermediate/youtube_candidates/N03_candidates.json",
+      "selected_video_path": "data/intermediate/selected_videos/N03_selected_video.json",
+      "normalized_input_path": "data/intermediate/transcripts/N03_normalized_input.json",
+      "model_output_raw_path": "data/intermediate/chunk_ranges/N03_model_output_raw.txt",
+      "topic_ranges_path": "data/intermediate/chunk_ranges/N03_topics_ranges.json",
+      "topics_path": "data/intermediate/chunks/N03_topics.json"
+    },
+    {
+      "node_id": "N04",
+      "node_title": "Eigenvalue Reinforcement",
+      "source_type": "youtube",
+      "candidates_path": "data/intermediate/youtube_candidates/N04_candidates.json",
+      "selected_video_path": "data/intermediate/selected_videos/N04_selected_video.json",
+      "normalized_input_path": "data/intermediate/transcripts/N04_normalized_input.json",
+      "model_output_raw_path": "data/intermediate/chunk_ranges/N04_model_output_raw.txt",
+      "topic_ranges_path": "data/intermediate/chunk_ranges/N04_topics_ranges.json",
+      "topics_path": "data/intermediate/chunks/N04_topics.json"
+    }
+  ]
+}

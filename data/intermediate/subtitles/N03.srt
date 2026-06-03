@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:12,000
+Welcome to today's session on overfitting mitigation. We'll explore why models overfit and how to prevent it. By the end, you'll understand key strategies like regularization and dropout.
+
+2
+00:00:12,000 --> 00:00:25,286
+Let's dive into the techniques. Regularization adds a penalty to the loss function, while dropout randomly deactivates neurons. Data augmentation increases diversity, and early stopping halts training when validation performance plateaus.
+
+3
+00:00:25,286 --> 00:00:36,857
+Consider this example: a model overfits training data. By applying dropout, we force the network to learn more robust features, leading to better generalization on new data.

@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:10,714
+Today we'll explore how linear algebra concepts are applied across disciplines. From computer graphics to quantum mechanics, these tools are essential for modeling complex systems.
+
+2
+00:00:10,714 --> 00:00:21,857
+Let's examine specific applications: 3D transformations in video games, dimensionality reduction in AI, quantum state analysis, and economic modeling. Each uses linear algebra in unique ways.
+
+3
+00:00:21,857 --> 00:00:33,000
+Take principal component analysis - a key technique in data science. We'll walk through how covariance matrices and eigenvalues help reduce data dimensions while preserving variance.
+
+4
+00:00:33,000 --> 00:00:41,143
+Common mistakes include confusing linear transformations with matrices, or misinterpreting eigenvalues as universal physical quantities. Let's clarify these concepts.
+
+5
+00:00:41,143 --> 00:00:50,143
+Remember, applying linear algebra requires understanding the context. Challenge yourself to think critically about how these mathematical tools solve real-world problems.

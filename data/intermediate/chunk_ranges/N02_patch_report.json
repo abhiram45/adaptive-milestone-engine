@@ -1,0 +1,12 @@
+{
+  "patched": false,
+  "patches": [],
+  "topic_ranges": [
+    {
+      "topic_id": "T01",
+      "topic": "foreign",
+      "i_start": 0,
+      "i_end": 0
+    }
+  ]
+}

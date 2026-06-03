@@ -1,0 +1,32 @@
+[
+  {
+    "topic_id": "T01",
+    "topic": "Linear Transformations and Matrices",
+    "i_start": 0,
+    "i_end": 24
+  },
+  {
+    "topic_id": "T02",
+    "topic": "Properties of Linear Transformations",
+    "i_start": 25,
+    "i_end": 49
+  },
+  {
+    "topic_id": "T03",
+    "topic": "Matrix-Vector Multiplication",
+    "i_start": 50,
+    "i_end": 86
+  },
+  {
+    "topic_id": "T04",
+    "topic": "Examples of Linear Transformations",
+    "i_start": 87,
+    "i_end": 116
+  },
+  {
+    "topic_id": "T05",
+    "topic": "Matrix Interpretation and Transformation Effects",
+    "i_start": 117,
+    "i_end": 157
+  }
+]

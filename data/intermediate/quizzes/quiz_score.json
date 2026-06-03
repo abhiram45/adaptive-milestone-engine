@@ -1,0 +1,58 @@
+{
+  "quiz_id": "linear_algebra_quiz_001",
+  "raw_score": 4,
+  "max_score": 5,
+  "normalized_score_0_to_10": 8.0,
+  "results": [
+    {
+      "question_id": "q1",
+      "submitted_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "Adding vectors component-wise results in another vector. Scalars, matrices, and tensors are different mathematical objects."
+    },
+    {
+      "question_id": "q2",
+      "submitted_answer": "A",
+      "correct_answer": "A",
+      "is_correct": true,
+      "explanation": "The determinant of a 2x2 matrix [[a, b], [c, d]] is calculated as ad - bc. Here, 2*4 - 5*3 = 8 - 15 = -7."
+    },
+    {
+      "question_id": "q3",
+      "submitted_answer": "A",
+      "correct_answer": "A",
+      "is_correct": true,
+      "explanation": "A linear combination is formed by scaling the vectors and adding them. [1, 2] + [3, 4] = [4, 6], which matches option A."
+    },
+    {
+      "question_id": "q4",
+      "submitted_answer": "C",
+      "correct_answer": "A",
+      "is_correct": false,
+      "explanation": "Adding the equations: 3x = 6 → x=2. Substituting back: 2(2) + y =5 → y=1. Hence, x=2, y=1."
+    },
+    {
+      "question_id": "q5",
+      "submitted_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "An eigenvalue λ satisfies A*v = λ*v for some non-zero vector v. This defines the relationship between the matrix and its eigenvectors."
+    }
+  ],
+  "level": 8,
+  "profile_analysis": {
+    "strengths": [
+      "Vector Operations",
+      "Matrix Determinants",
+      "Linear Combinations",
+      "Eigenvalue Concepts"
+    ],
+    "weaknesses": [
+      "System of Equations Solving"
+    ],
+    "improvement_areas": [
+      "System of Equations Solving"
+    ]
+  }
+}

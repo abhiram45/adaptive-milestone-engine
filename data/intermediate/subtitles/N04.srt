@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:14,143
+Today, we'll explore advanced strategies to prevent overfitting in neural networks. Overfitting occurs when a model memorizes training data instead of learning generalizable patterns. We'll examine techniques like regularization, dropout, and data augmentation.
+
+2
+00:00:14,143 --> 00:00:25,714
+Regularization techniques add constraints to model parameters. L1 regularization (Lasso) encourages sparsity by penalizing non-zero coefficients, while L2 regularization (Ridge) penalizes large weights to prevent model complexity.
+
+3
+00:00:25,714 --> 00:00:37,286
+Dropout is a powerful technique that randomly deactivates neurons during training. This forces the model to learn redundant features, reducing reliance on specific neurons and improving generalization.
+
+4
+00:00:37,286 --> 00:00:49,714
+Data augmentation is particularly effective in computer vision tasks. By applying transformations like rotation, flipping, or zooming, we artificially expand the training dataset, helping the model learn invariant features.
+
+5
+00:00:49,714 --> 00:01:02,143
+Early stopping is a critical technique that monitors validation loss over epochs. By stopping training when validation error plateaus, we prevent the model from overfitting to the training data.

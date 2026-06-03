@@ -1,0 +1,58 @@
+[
+  {
+    "node_id": "N01",
+    "node_title": "System of Equations Solving",
+    "timestamp": "2026-06-03T17:06:39.463801",
+    "status": "success",
+    "generation_method": "youtube",
+    "video_details": {
+      "video_id": "oKqtgz2eo-Y",
+      "title": "Solving Systems of Equations By Elimination & Substitution With 2 Variables",
+      "channel": "The Organic Chemistry Tutor",
+      "view_count": null,
+      "transcript_language": "English (Native)"
+    }
+  },
+  {
+    "node_id": "N02",
+    "node_title": "Matrix Methods for Systems",
+    "timestamp": "2026-06-03T17:06:47.638478",
+    "status": "success",
+    "generation_method": "youtube",
+    "video_details": {
+      "video_id": "VmN19GVAqqM",
+      "title": "Solution of system of equations by matrix method",
+      "channel": "Mathematics Hub",
+      "view_count": null,
+      "transcript_language": "English (Native)"
+    }
+  },
+  {
+    "node_id": "N03",
+    "node_title": "Linear Transformations",
+    "timestamp": "2026-06-03T17:07:12.145580",
+    "status": "success",
+    "generation_method": "youtube",
+    "video_details": {
+      "video_id": "kYB8IZa5AuE",
+      "title": "Linear transformations and matrices | Chapter 3, Essence of linear algebra",
+      "channel": "3Blue1Brown",
+      "view_count": null,
+      "transcript_language": "English (Native)"
+    }
+  },
+  {
+    "node_id": "N04",
+    "node_title": "Eigenvalue Reinforcement",
+    "timestamp": "2026-06-03T17:07:42.235314",
+    "status": "success",
+    "generation_method": "youtube",
+    "video_details": {
+      "video_id": "PFDu9oVAE-g",
+      "title": "Eigenvectors and eigenvalues | Chapter 14, Essence of linear algebra",
+      "channel": "3Blue1Brown",
+      "view_count": null,
+      "transcript_language": "English (Native)"
+    }
+  }
+]

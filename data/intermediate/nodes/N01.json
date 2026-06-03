@@ -1,0 +1,96 @@
+{
+  "node_id": "N01",
+  "title": "System of Equations Solving",
+  "one_line_goal": "Master techniques for solving linear systems using substitution, elimination, and matrix methods",
+  "section_writeup_md": "Linear systems consist of multiple equations with variables. Solving them requires finding values that satisfy all equations simultaneously. Key methods include:\n\n1. **Substitution**: Solve one equation for a variable and substitute into others.\n2. **Elimination**: Add/multiply equations to eliminate variables.\n3. **Matrix Methods**: Use augmented matrices and row operations (Gaussian elimination).\n\nCommon pitfalls include mishandling signs in elimination or misapplying matrix row operations.",
+  "misconceptions": [
+    {
+      "title": "Elimination requires adding equations directly",
+      "correction": "You can multiply equations by scalars first to align coefficients before adding."
+    },
+    {
+      "title": "Matrices always require a calculator",
+      "correction": "Manual row operations (like swapping rows or scaling) are fundamental to understanding matrix methods."
+    }
+  ],
+  "worked_examples": [
+    {
+      "title": "Substitution Example",
+      "problem": "Solve: 2x + y = 7 and x - y = 1",
+      "solution": "From second equation: x = y + 1. Substitute into first: 2(y+1) + y = 7 → 3y + 2 = 7 → y = 5/3. Then x = 8/3."
+    },
+    {
+      "title": "Elimination Example",
+      "problem": "Solve: 3x + 2y = 12 and 5x - 2y = 8",
+      "solution": "Add equations: 8x = 20 → x = 2.5. Substitute back: 3(2.5) + 2y = 12 → y = 2.25."
+    }
+  ],
+  "slide_deck": {
+    "slides": [
+      {
+        "slide_id": "S01",
+        "title": "Introduction to Systems",
+        "bullets": [
+          "A system of equations has multiple equations with shared variables",
+          "Solutions are points where all equations intersect",
+          "Common methods: substitution, elimination, matrices"
+        ],
+        "speaker_notes": "Start with visual of two lines intersecting. Emphasize that solutions must satisfy all equations."
+      },
+      {
+        "slide_id": "S02",
+        "title": "Substitution Method",
+        "bullets": [
+          "Solve one equation for a variable",
+          "Substitute into other equations",
+          "Solve for remaining variables"
+        ],
+        "speaker_notes": "Demonstrate step-by-step with a simple example. Highlight the need to check solutions in all equations."
+      },
+      {
+        "slide_id": "S03",
+        "title": "Elimination Method",
+        "bullets": [
+          "Multiply equations to align coefficients",
+          "Add equations to eliminate a variable",
+          "Solve for remaining variable"
+        ],
+        "speaker_notes": "Show how multiplying equations by scalars can create opposite coefficients. Warn against sign errors."
+      },
+      {
+        "slide_id": "S04",
+        "title": "Matrix Methods",
+        "bullets": [
+          "Augmented matrix format [A|B]",
+          "Row operations: swap, scale, add rows",
+          "Goal: row-echelon form"
+        ],
+        "speaker_notes": "Explain how matrices generalize substitution/elimination. Mention Cramer's rule as an advanced topic."
+      }
+    ]
+  },
+  "narration": {
+    "segments": [
+      {
+        "segment_id": "SEG01",
+        "slide_id": "S01",
+        "text": "Today we'll explore solving systems of equations. These systems appear in physics, economics, and engineering. We'll cover three core methods: substitution, elimination, and matrix operations. Let's start with the basics."
+      },
+      {
+        "segment_id": "SEG02",
+        "slide_id": "S02",
+        "text": "Let's focus on substitution. Take the system: 2x + y = 7 and x - y = 1. Solve the second equation for x: x = y + 1. Substitute this into the first equation to eliminate x. This gives 2(y+1) + y = 7. Solve for y, then plug back to find x."
+      },
+      {
+        "segment_id": "SEG03",
+        "slide_id": "S03",
+        "text": "Now for elimination. Consider 3x + 2y = 12 and 5x - 2y = 8. Notice the coefficients of y are +2 and -2. Adding the equations eliminates y. This gives 8x = 20 → x = 2.5. Substitute back to find y."
+      },
+      {
+        "segment_id": "SEG04",
+        "slide_id": "S04",
+        "text": "Finally, matrix methods. For the system 2x + y = 7 and x - y = 1, the augmented matrix is [2 1 | 7; 1 -1 | 1]. Perform row operations: swap rows if needed, scale rows, add rows. The goal is to reach row-echelon form where you can back-substitute."
+      }
+    ]
+  }
+}

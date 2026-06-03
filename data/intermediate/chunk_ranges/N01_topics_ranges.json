@@ -1,0 +1,20 @@
+[
+  {
+    "topic_id": "T01",
+    "topic": "Elimination Method",
+    "i_start": 0,
+    "i_end": 75
+  },
+  {
+    "topic_id": "T02",
+    "topic": "Substitution Method",
+    "i_start": 76,
+    "i_end": 255
+  },
+  {
+    "topic_id": "T03",
+    "topic": "Conclusion",
+    "i_start": 256,
+    "i_end": 259
+  }
+]

@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:11,143
+Today we'll explore backpropagation, the algorithm that enables neural networks to learn from data. It's the process of calculating gradients for weight updates in a network.
+
+2
+00:00:11,143 --> 00:00:22,714
+The chain rule is central to backpropagation. It allows us to break down complex gradients into smaller, manageable parts by multiplying partial derivatives along the computation path.
+
+3
+00:00:22,714 --> 00:00:36,429
+In the forward pass, we compute the network's output by propagating inputs through layers. This gives us the predicted value, which we then compare to the true label to calculate the loss.
+
+4
+00:00:36,429 --> 00:00:49,714
+During the backward pass, we start with the error at the output layer and propagate it backward through the network. This tells us how each weight contributes to the overall error.
+
+5
+00:00:49,714 --> 00:01:00,000
+Using the computed gradients, we update the weights via gradient descent. This iterative process continues until the network's predictions closely match the true labels.
+
+6
+00:01:00,000 --> 00:01:09,857
+Backpropagation is the backbone of training neural networks. It enables the optimization of complex models by systematically adjusting weights to minimize prediction errors.

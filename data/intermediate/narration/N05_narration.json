@@ -1,0 +1,31 @@
+{
+  "node_id": "N05",
+  "title": "Applications of Linear Algebra",
+  "segments": [
+    {
+      "segment_id": "SEG01",
+      "slide_id": "S01",
+      "text": "Today we'll explore how linear algebra concepts are applied across disciplines. From computer graphics to quantum mechanics, these tools are essential for modeling complex systems."
+    },
+    {
+      "segment_id": "SEG02",
+      "slide_id": "S02",
+      "text": "Let's examine specific applications: 3D transformations in video games, dimensionality reduction in AI, quantum state analysis, and economic modeling. Each uses linear algebra in unique ways."
+    },
+    {
+      "segment_id": "SEG03",
+      "slide_id": "S03",
+      "text": "Take principal component analysis - a key technique in data science. We'll walk through how covariance matrices and eigenvalues help reduce data dimensions while preserving variance."
+    },
+    {
+      "segment_id": "SEG04",
+      "slide_id": "S04",
+      "text": "Common mistakes include confusing linear transformations with matrices, or misinterpreting eigenvalues as universal physical quantities. Let's clarify these concepts."
+    },
+    {
+      "segment_id": "SEG05",
+      "slide_id": "S05",
+      "text": "Remember, applying linear algebra requires understanding the context. Challenge yourself to think critically about how these mathematical tools solve real-world problems."
+    }
+  ]
+}

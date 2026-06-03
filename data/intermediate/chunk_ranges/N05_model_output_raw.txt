@@ -1,0 +1,34 @@
+{
+  "topics": [
+    {
+      "topic_id": "T01",
+      "topic": "Vector perspectives",
+      "i_start": 0,
+      "i_end": 10
+    },
+    {
+      "topic_id": "T02",
+      "topic": "Coordinate system",
+      "i_start": 11,
+      "i_end": 25
+    },
+    {
+      "topic_id": "T03",
+      "topic": "Vector addition",
+      "i_start": 26,
+      "i_end": 35
+    },
+    {
+      "topic_id": "T04",
+      "topic": "Scalar multiplication",
+      "i_start": 36,
+      "i_end": 45
+    },
+    {
+      "topic_id": "T05",
+      "topic": "Applications and importance",
+      "i_start": 46,
+      "i_end": 156
+    }
+  ]
+}

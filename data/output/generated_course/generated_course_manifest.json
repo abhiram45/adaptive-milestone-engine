@@ -1,0 +1,252 @@
+{
+  "topic": "ALL of Linear Algebra in 7 minutes",
+  "selected_branch": "generated",
+  "mode": "generated_content",
+  "nodes": [
+    {
+      "node_id": "N01",
+      "title": "Introduction to Vectors and Vector Spaces",
+      "slides_path": "data/intermediate/slides/N01_slides.json",
+      "narration_path": "data/intermediate/narration/N01_narration.json",
+      "audio_segments": [
+        {
+          "segment_id": "SEG01",
+          "slide_id": "S01",
+          "text": "Let's start with the basics: vectors are fundamental in linear algebra. Think of them as directed quantities with magnitude and direction. They can be represented as column vectors, like [3, -1, 5], or row vectors. Vectors aren't just geometric arrows—they're abstract entities that can exist in any dimension.",
+          "audio_path": "data/intermediate/audio/N01_SEG01.wav",
+          "duration_sec": 20.571428571428573,
+          "backend": "piper"
+        },
+        {
+          "segment_id": "SEG02",
+          "slide_id": "S02",
+          "text": "A vector space is a set of vectors that follows eight key rules. These axioms ensure consistency in operations like addition and scalar multiplication. Let's break down each requirement and see how they form the foundation of linear algebra.",
+          "audio_path": "data/intermediate/audio/N01_SEG02.wav",
+          "duration_sec": 16.714285714285715,
+          "backend": "piper"
+        },
+        {
+          "segment_id": "SEG03",
+          "slide_id": "S03",
+          "text": "Vector spaces aren't limited to Euclidean space. They can include things like polynomials, functions, or matrices. For example, the set of all 2x2 matrices forms a vector space because it satisfies all the axioms. This abstraction allows us to apply linear algebra to diverse mathematical structures.",
+          "audio_path": "data/intermediate/audio/N01_SEG03.wav",
+          "duration_sec": 19.714285714285715,
+          "backend": "piper"
+        }
+      ],
+      "subtitle_path": "data/intermediate/subtitles/N01.srt"
+    },
+    {
+      "node_id": "N02",
+      "title": "Matrices and Matrix Operations",
+      "slides_path": "data/intermediate/slides/N02_slides.json",
+      "narration_path": "data/intermediate/narration/N02_narration.json",
+      "audio_segments": [
+        {
+          "segment_id": "SEG01",
+          "slide_id": "S01",
+          "text": "Welcome to matrices and operations. Today, we'll explore how matrices represent systems of equations and perform critical operations like addition, multiplication, and inversion.",
+          "audio_path": "data/intermediate/audio/N02_SEG01.wav",
+          "duration_sec": 9.857142857142858,
+          "backend": "piper"
+        },
+        {
+          "segment_id": "SEG02",
+          "slide_id": "S02",
+          "text": "Matrix addition is straightforward: align elements and add corresponding entries. Let's see this in action with our example.",
+          "audio_path": "data/intermediate/audio/N02_SEG02.wav",
+          "duration_sec": 7.7142857142857135,
+          "backend": "piper"
+        },
+        {
+          "segment_id": "SEG03",
+          "slide_id": "S03",
+          "text": "Matrix multiplication follows the row-column rule. Remember, the order matters—AB ≠ BA. Let's walk through this example.",
+          "audio_path": "data/intermediate/audio/N02_SEG03.wav",
+          "duration_sec": 7.285714285714286,
+          "backend": "piper"
+        },
+        {
+          "segment_id": "SEG04",
+          "slide_id": "S04",
+          "text": "Determinants determine invertibility. For a 2x2 matrix, the determinant is ad - bc. If it's zero, the matrix has no inverse.",
+          "audio_path": "data/intermediate/audio/N02_SEG04.wav",
+          "duration_sec": 9.0,
+          "backend": "piper"
+        },
+        {
+          "segment_id": "SEG05",
+          "slide_id": "S05",
+          "text": "By inverting the coefficient matrix, we can solve systems efficiently. This example demonstrates the process in practice.",
+          "audio_path": "data/intermediate/audio/N02_SEG05.wav",
+          "duration_sec": 7.285714285714286,
+          "backend": "piper"
+        }
+      ],
+      "subtitle_path": "data/intermediate/subtitles/N02.srt"
+    },
+    {
+      "node_id": "N03",
+      "title": "Linear Transformations",
+      "slides_path": "data/intermediate/slides/N03_slides.json",
+      "narration_path": "data/intermediate/narration/N03_narration.json",
+      "audio_segments": [
+        {
+          "segment_id": "SEG01",
+          "slide_id": "S01",
+          "text": "We're exploring how linear transformations operate on vectors. These are special functions that maintain the structure of vector spaces. Think of them as operations that rotate, scale, or project vectors in a consistent way.",
+          "audio_path": "data/intermediate/audio/N03_SEG01.wav",
+          "duration_sec": 14.571428571428571,
+          "backend": "piper"
+        },
+        {
+          "segment_id": "SEG02",
+          "slide_id": "S02",
+          "text": "Every linear transformation can be represented by a matrix. This matrix defines how the standard basis vectors are transformed. The matrix multiplication process effectively applies the transformation to any vector.",
+          "audio_path": "data/intermediate/audio/N03_SEG02.wav",
+          "duration_sec": 12.857142857142856,
+          "backend": "piper"
+        },
+        {
+          "segment_id": "SEG03",
+          "slide_id": "S03",
+          "text": "One key property is that linear transformations always map the origin to itself. This means that if you have a transformation T, then T(0) = 0. This preserves the structure of the vector space.",
+          "audio_path": "data/intermediate/audio/N03_SEG03.wav",
+          "duration_sec": 14.571428571428571,
+          "backend": "piper"
+        },
+        {
+          "segment_id": "SEG04",
+          "slide_id": "S04",
+          "text": "Let's look at specific examples. A rotation matrix changes the direction of a vector by a certain angle. A scaling matrix stretches or compresses vectors along axes. A projection matrix maps vectors onto a subspace, like the x-axis.",
+          "audio_path": "data/intermediate/audio/N03_SEG04.wav",
+          "duration_sec": 16.285714285714285,
+          "backend": "piper"
+        },
+        {
+          "segment_id": "SEG05",
+          "slide_id": "S05",
+          "text": "Matrix multiplication is the core operation for composing transformations. When you multiply two matrices, you're combining their transformations. However, the order of multiplication matters, which is a common source of confusion.",
+          "audio_path": "data/intermediate/audio/N03_SEG05.wav",
+          "duration_sec": 13.285714285714285,
+          "backend": "piper"
+        },
+        {
+          "segment_id": "SEG06",
+          "slide_id": "S06",
+          "text": "Let's clarify some common misunderstandings. Not all matrices represent linear transformations. Also, matrix multiplication is not commutative, so AB and BA can give different results. Finally, not all linear transformations are invertible.",
+          "audio_path": "data/intermediate/audio/N03_SEG06.wav",
+          "duration_sec": 13.714285714285714,
+          "backend": "piper"
+        },
+        {
+          "segment_id": "SEG07",
+          "slide_id": "S07",
+          "text": "To summarize, linear transformations are fundamental in linear algebra. They can be represented by matrices, and their properties underpin many applications in mathematics and science. Understanding them is key to solving complex problems.",
+          "audio_path": "data/intermediate/audio/N03_SEG07.wav",
+          "duration_sec": 14.142857142857142,
+          "backend": "piper"
+        }
+      ],
+      "subtitle_path": "data/intermediate/subtitles/N03.srt"
+    },
+    {
+      "node_id": "N04",
+      "title": "Eigenvalues and Eigenvectors",
+      "slides_path": "data/intermediate/slides/N04_slides.json",
+      "narration_path": "data/intermediate/narration/N04_narration.json",
+      "audio_segments": [
+        {
+          "segment_id": "SEG01",
+          "slide_id": "S01",
+          "text": "Today, we explore eigenvalues and eigenvectors—key concepts that reveal the essence of linear transformations. Imagine a matrix acting on a vector; eigenvectors are the rare directions where the matrix simply scales the vector without rotating it.",
+          "audio_path": "data/intermediate/audio/N04_SEG01.wav",
+          "duration_sec": 15.428571428571427,
+          "backend": "piper"
+        },
+        {
+          "segment_id": "SEG02",
+          "slide_id": "S02",
+          "text": "The eigenvalue equation $ A\\mathbf{v} = \\lambda\\mathbf{v} $ is central. Rearranging gives $ (A - \\lambda I)\\mathbf{v} = 0 $, which has non-trivial solutions only when the determinant of $ A - \\lambda I $ is zero. This leads to the characteristic equation.",
+          "audio_path": "data/intermediate/audio/N04_SEG02.wav",
+          "duration_sec": 18.42857142857143,
+          "backend": "piper"
+        },
+        {
+          "segment_id": "SEG03",
+          "slide_id": "S03",
+          "text": "Eigenvalues have deep connections to matrix properties. For instance, the sum of eigenvalues equals the trace of the matrix, and their product equals the determinant. These relationships are vital for analysis.",
+          "audio_path": "data/intermediate/audio/N04_SEG03.wav",
+          "duration_sec": 13.285714285714285,
+          "backend": "piper"
+        },
+        {
+          "segment_id": "SEG04",
+          "slide_id": "S04",
+          "text": "Let’s look at a simple example. The matrix $ \\begin{bmatrix} 2 & 0 \\\\ 0 & 3 \\end{bmatrix} $ scales the x-axis by 2 and y-axis by 3. Its eigenvectors are the standard basis vectors, as they align with the scaling directions.",
+          "audio_path": "data/intermediate/audio/N04_SEG04.wav",
+          "duration_sec": 18.0,
+          "backend": "piper"
+        },
+        {
+          "segment_id": "SEG05",
+          "slide_id": "S05",
+          "text": "Eigenvalues underpin many applications. From analyzing system stability to reducing data dimensions in PCA, they provide insight into the core behavior of linear transformations.",
+          "audio_path": "data/intermediate/audio/N04_SEG05.wav",
+          "duration_sec": 10.285714285714286,
+          "backend": "piper"
+        }
+      ],
+      "subtitle_path": "data/intermediate/subtitles/N04.srt"
+    },
+    {
+      "node_id": "N05",
+      "title": "Applications of Linear Algebra",
+      "slides_path": "data/intermediate/slides/N05_slides.json",
+      "narration_path": "data/intermediate/narration/N05_narration.json",
+      "audio_segments": [
+        {
+          "segment_id": "SEG01",
+          "slide_id": "S01",
+          "text": "Today we'll explore how linear algebra concepts are applied across disciplines. From computer graphics to quantum mechanics, these tools are essential for modeling complex systems.",
+          "audio_path": "data/intermediate/audio/N05_SEG01.wav",
+          "duration_sec": 10.714285714285715,
+          "backend": "piper"
+        },
+        {
+          "segment_id": "SEG02",
+          "slide_id": "S02",
+          "text": "Let's examine specific applications: 3D transformations in video games, dimensionality reduction in AI, quantum state analysis, and economic modeling. Each uses linear algebra in unique ways.",
+          "audio_path": "data/intermediate/audio/N05_SEG02.wav",
+          "duration_sec": 11.142857142857142,
+          "backend": "piper"
+        },
+        {
+          "segment_id": "SEG03",
+          "slide_id": "S03",
+          "text": "Take principal component analysis - a key technique in data science. We'll walk through how covariance matrices and eigenvalues help reduce data dimensions while preserving variance.",
+          "audio_path": "data/intermediate/audio/N05_SEG03.wav",
+          "duration_sec": 11.142857142857142,
+          "backend": "piper"
+        },
+        {
+          "segment_id": "SEG04",
+          "slide_id": "S04",
+          "text": "Common mistakes include confusing linear transformations with matrices, or misinterpreting eigenvalues as universal physical quantities. Let's clarify these concepts.",
+          "audio_path": "data/intermediate/audio/N05_SEG04.wav",
+          "duration_sec": 8.142857142857142,
+          "backend": "piper"
+        },
+        {
+          "segment_id": "SEG05",
+          "slide_id": "S05",
+          "text": "Remember, applying linear algebra requires understanding the context. Challenge yourself to think critically about how these mathematical tools solve real-world problems.",
+          "audio_path": "data/intermediate/audio/N05_SEG05.wav",
+          "duration_sec": 9.0,
+          "backend": "piper"
+        }
+      ],
+      "subtitle_path": "data/intermediate/subtitles/N05.srt"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+"""Progress view component."""
+
